@@ -81,7 +81,7 @@
     "nome": "!dooley",
     "id": "51707cc7bfa040f186cabf89ffe41e35",
     "descricao": "De Pica-Pau",
-    "volume": 30
+    "volume": 300
   },
   {
     "nome": "!ranheta",
@@ -597,7 +597,7 @@
     "nome": "!luigi",
     "id": "e3d16e778fe3432a8f16299ef7f3b298",
     "descricao": "Melhor em inglês",
-    "volume": -20
+    "volume": -60
   },
   {
     "nome": "!cj",
@@ -780,7 +780,7 @@
     "volume": 10
   },
   {
-    "nome": "!bibo",
+    "nome": "!bilbo",
     "id": "e8d514263b0e46bcba8efeec1b0b25fc",
     "descricao": "De O Senhor dos Anéis",
     "volume": 15
@@ -822,6 +822,12 @@
     "volume": 100
   },
   {
+    "nome": "!brenda",
+    "id": "070c9abfadc545d7b33f5004f72b0c56",
+    "descricao": "De Todo mundo em Panico",
+    "volume": 0
+  },
+  {
     "nome": "!navi",
     "id": "9c1dfe95a80a4de39897730d8343d714",
     "descricao": "De Zelda (inglês)",
@@ -861,7 +867,7 @@
     "nome": "!alberto",
     "id": "95e01d953caa4e6498d51635808c0da9",
     "descricao": "Narrador",
-    "volume": -5
+    "volume": -50
   },
   {
     "nome": "!voz_grossa",
@@ -1155,6 +1161,12 @@
     "nome": "!youtube",
     "id": "b953a0d114fc4aa2b67c3e29cb8a08fc",
     "descricao": "Meme das lives",
+    "volume": 0
+  },
+  {
+    "nome": "!ednaldo_pereira",
+    "id": "75b23bb50c5e4c95b4718844244f102f",
+    "descricao": "Meme da internet",
     "volume": 0
   }
 ]
