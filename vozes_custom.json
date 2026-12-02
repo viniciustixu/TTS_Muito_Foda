@@ -37,12 +37,6 @@
   },
   {
     "nome": "!chris",
-    "id": "4b215a58407c4def88e0892def6421b2",
-    "descricao": "De Todo Mundo Odeia o Chris",
-    "volume": 0
-  },
-  {
-    "nome": "!chris_2",
     "id": "d65c6d85022b46458b9d2347769c0766",
     "descricao": "De Todo Mundo Odeia o Chris",
     "volume": 0
@@ -1149,7 +1143,7 @@
     "nome": "!isabela",
     "id": "5661bf8cb97740fcb10d2f756abf7779",
     "descricao": "Voz feminina",
-    "volume": 100
+    "volume": 300
   },
   {
     "nome": "!tiktok",
