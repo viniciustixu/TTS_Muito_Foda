@@ -736,6 +736,13 @@
   },
   {
     "nome": "!mercador",
+    "id": "dcecf6c6580a4e3099e45486677df843",
+    "descricao": "De Resident Evil",
+    "volume": 0,
+    "prosody": false
+  },
+  {
+    "nome": "!mercador_remake",
     "id": "d0685ee51451496f8bdb1ffb533bb7b4",
     "descricao": "De Resident Evil",
     "volume": 0,
@@ -1316,6 +1323,13 @@
     "prosody": false
   },
   {
+    "nome": "!ednaldo_pereira",
+    "id": "75b23bb50c5e4c95b4718844244f102f",
+    "descricao": "Meme da internet",
+    "volume": 0,
+    "prosody": false
+  },
+  {
     "nome": "!away",
     "id": "73a52b2201ae48cf805cb4e7fbfedf2b",
     "descricao": "Humorista",
@@ -1358,9 +1372,9 @@
     "prosody": false
   },
   {
-    "nome": "!ednaldo_pereira",
-    "id": "75b23bb50c5e4c95b4718844244f102f",
-    "descricao": "Meme da internet",
+    "nome": "!farol",
+    "id": "eae7e2662d7f40799d9c7c4ef9403d3a",
+    "descricao": "Meme das lives",
     "volume": 0,
     "prosody": false
   }
