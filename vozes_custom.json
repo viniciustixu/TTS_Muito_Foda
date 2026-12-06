@@ -1379,10 +1379,10 @@
     "prosody": false
   },
   {
-    "nome": "!rodrigo_unk",
+    "nome": "!rod",
     "id": "236168196afd44efa6150104caafb1a1",
     "descricao": "Meme das lives",
-    "volume": 50,
-    "prosody": false
+    "volume": 30,
+    "prosody": true
   }
 ]
