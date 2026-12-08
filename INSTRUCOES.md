@@ -1,6 +1,10 @@
 # Instruções — página de Vozes (`/voices`)
 
 > Documento para agentes de IA. **Leia antes de alterar** `voices.html` ou `vozes_custom.json`.
+>
+> 📦 Para **lançar uma versão nova do app** (build + `version.json` + zip + histórico),
+> siga o [`RELEASE.md`](RELEASE.md). O `version.json` agora exige `sha256`.
+>
 > A chave da API fica em `.env` (`FISH_API_KEY=...`), que está no `.gitignore` e **nunca** vai pro GitHub.
 
 ## ⛔ REGRA OBRIGATÓRIA — nunca commitar sem permissão
