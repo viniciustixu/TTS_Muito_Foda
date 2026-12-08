@@ -1395,9 +1395,9 @@
     "id": "236168196afd44efa6150104caafb1a1",
     "descricao": "Meme das lives",
     "volume": 30,
-    "prosody": false,
+    "prosody": true,
     "rules": {
-      "enabled": true,
+      "enabled": false,
       "cooldown": 0,
       "blacklist": [],
       "channel_blacklist": []
