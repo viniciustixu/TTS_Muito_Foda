@@ -1397,7 +1397,7 @@
     "volume": 30,
     "prosody": true,
     "rules": {
-      "enabled": false,
+      "enabled": true,
       "cooldown": 0,
       "blacklist": [],
       "channel_blacklist": []
