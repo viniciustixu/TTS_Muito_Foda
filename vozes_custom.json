@@ -1402,5 +1402,18 @@
       "blacklist": [],
       "channel_blacklist": []
     }
+  },
+  {
+    "nome": "!viniba",
+    "id": "4e1b50d34fb2444fbd0118f4636c7dfd",
+    "descricao": "Meme das lives",
+    "volume": 10,
+    "prosody": true,
+    "rules": {
+      "enabled": true,
+      "cooldown": 0,
+      "blacklist": [],
+      "channel_blacklist": []
+    }
   }
 ]
