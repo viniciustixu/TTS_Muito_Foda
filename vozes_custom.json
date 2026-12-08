@@ -1369,20 +1369,38 @@
     "id": "b953a0d114fc4aa2b67c3e29cb8a08fc",
     "descricao": "Meme das lives",
     "volume": 0,
-    "prosody": false
+    "prosody": false,
+    "rules": {
+      "enabled": true,
+      "cooldown": 0,
+      "blacklist": [],
+      "channel_blacklist": []
+    }
   },
   {
     "nome": "!farol",
     "id": "eae7e2662d7f40799d9c7c4ef9403d3a",
     "descricao": "Meme das lives",
     "volume": 0,
-    "prosody": false
+    "prosody": false,
+    "rules": {
+      "enabled": true,
+      "cooldown": 0,
+      "blacklist": [],
+      "channel_blacklist": []
+    }
   },
   {
     "nome": "!rod",
     "id": "236168196afd44efa6150104caafb1a1",
     "descricao": "Meme das lives",
     "volume": 30,
-    "prosody": true
+    "prosody": true,
+    "rules": {
+      "enabled": true,
+      "cooldown": 0,
+      "blacklist": [],
+      "channel_blacklist": []
+    }
   }
 ]
