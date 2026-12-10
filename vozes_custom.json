@@ -1415,5 +1415,18 @@
       "blacklist": [],
       "channel_blacklist": []
     }
+  },
+  {
+    "nome": "!luiz",
+    "id": "fa30453cbd8148f99683d00d70d1d267",
+    "descricao": "Meme das lives",
+    "volume": 10,
+    "prosody": false,
+    "rules": {
+      "enabled": true,
+      "cooldown": 0,
+      "blacklist": [],
+      "channel_blacklist": []
+    }
   }
 ]
