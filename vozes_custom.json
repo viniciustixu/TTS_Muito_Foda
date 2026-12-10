@@ -1420,7 +1420,7 @@
     "nome": "!luiz",
     "id": "fa30453cbd8148f99683d00d70d1d267",
     "descricao": "Meme das lives",
-    "volume": 10,
+    "volume": 30,
     "prosody": true,
     "rules": {
       "enabled": true,
