@@ -3,7 +3,7 @@
 Sistema de Text-to-Speech para chat ao vivo do YouTube com suporte a ElevenLabs e edge-tts.
 
 > 🚀 **Vai lançar uma versão nova?** Siga o passo a passo em [`RELEASE.md`](RELEASE.md).
-> Desde a 3.6.0 o app se atualiza sozinho e o `version.json` precisa do `sha256`.
+> Desde a 4.0.0 o app se atualiza sozinho e o `version.json` precisa do `sha256`.
 
 ## Download
 

@@ -21,7 +21,7 @@ Leia isto **antes** de mexer no `version.json`.
 
 ## Por que mudou (o que o app faz ao abrir)
 
-Ao abrir, o app (3.6.0+) lê:
+Ao abrir, o app (4.0.0+) lê:
 
 ```
 https://viniciustixu.github.io/TTS_Muito_Foda/version.json
@@ -44,7 +44,7 @@ No repositório do app (`C:\Users\Tixu\Desktop\TTS projeto\TTS-Youtube-ElevenLab
 no arquivo `tts_muito_foda.py`:
 
 ```python
-APP_VERSION = "3.6.0"   # troque para a versão nova, ex.: "3.6.1"
+APP_VERSION = "4.0.0"   # troque para a versão nova, ex.: "4.0.1"
 ```
 
 Essa versão é embutida no executável automaticamente pelo PyInstaller.
@@ -94,10 +94,10 @@ O histórico é **manual**. Copie o bloco de uma versão anterior, ajuste e colo
 no topo da lista (logo depois de `<div class="space-y-8">`):
 
 ```html
-<!-- v3.6.0 -->
-<div class="border-l-4 border-gray-600 pl-6" data-version="3.6.0">
+<!-- v4.0.0 -->
+<div class="border-l-4 border-gray-600 pl-6" data-version="4.0.0">
   <div class="flex items-center gap-3 mb-3">
-    <span class="bg-gray-700 text-white text-sm font-bold px-3 py-1 rounded-full">v3.6.0</span>
+    <span class="bg-gray-700 text-white text-sm font-bold px-3 py-1 rounded-full">v4.0.0</span>
   </div>
 
   <h3 class="text-xl font-semibold text-white mb-2">Título do que mudou</h3>
@@ -155,9 +155,9 @@ Faça commit/push no repositório do site (GitHub Pages).
 
 ```json
 {
-  "version": "3.6.0",
+  "version": "4.0.0",
   "url": "https://viniciustixu.github.io/TTS_Muito_Foda/home",
-  "download": "https://viniciustixu.github.io/TTS_Muito_Foda/TTS_v3.6.0.zip",
+  "download": "https://viniciustixu.github.io/TTS_Muito_Foda/TTS_v4.0.0.zip",
   "sha256": "7993f471f108f24820be3207d90e29632effbffc556a98d640d92924b0fe4dcf",
   "size": 36878850,
   "notes": ["Atualização automática ao abrir o app", "O app baixa, valida e reabre já na versão nova"],
@@ -190,10 +190,10 @@ Faça commit/push no repositório do site (GitHub Pages).
 
 ---
 
-## Primeira vez (3.5.0 → 3.6.0)
+## Primeira vez (3.5.0 → 4.0.0)
 
-A `3.6.0` é a **primeira versão com atualização automática**. Quem está na `3.5.0`
-precisa baixar **manualmente uma vez**. Da `3.6.0` em diante, atualiza sozinho.
+A `4.0.0` é a **primeira versão com atualização automática**. Quem está na `3.5.0`
+precisa baixar **manualmente uma vez**. Da `4.0.0` em diante, atualiza sozinho.
 
 ---
 

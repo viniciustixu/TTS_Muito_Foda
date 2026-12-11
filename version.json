@@ -2,11 +2,12 @@
   "version": "4.0.0",
   "url": "https://viniciustixu.github.io/TTS_Muito_Foda/home",
   "download": "https://viniciustixu.github.io/TTS_Muito_Foda/TTS_v4.0.0.zip",
-  "sha256": "1f94b2cc74d705f40df35171298c4f392336f97a75bee7f2917e029a9e83eaaf",
-  "size": 36880629,
+  "sha256": "41c4e06fab8daa8c9a4724860e779c622e2b4e1e724fe64fa0eac0c6ca81f9d8",
+  "size": 36881028,
   "notes": [
     "Atualização automática ao abrir o app",
-    "Nova tela de atualização com o ícone do app"
+    "Nova tela de atualização com o ícone do app",
+    "Correção: erro 'Failed to load Python DLL' ao reiniciar após atualizar"
   ],
   "mandatory": false
 }
