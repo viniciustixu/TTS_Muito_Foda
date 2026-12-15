@@ -1,13 +1,13 @@
 {
-  "version": "4.0.0",
+  "version": "4.1.0",
   "url": "https://viniciustixu.github.io/TTS_Muito_Foda/home",
-  "download": "https://viniciustixu.github.io/TTS_Muito_Foda/TTS_v4.0.0.zip",
-  "sha256": "41c4e06fab8daa8c9a4724860e779c622e2b4e1e724fe64fa0eac0c6ca81f9d8",
-  "size": 36881028,
+  "download": "https://viniciustixu.github.io/TTS_Muito_Foda/TTS_v4.1.0.zip",
+  "sha256": "f0f8e367234bf0eda118ba84f9ef27b248c98a2cf9dd0474cfbb577bf73c6d8a",
+  "size": 36896404,
   "notes": [
-    "Atualização automática ao abrir o app",
-    "Nova tela de atualização com o ícone do app",
-    "Correção: erro 'Failed to load Python DLL' ao reiniciar após atualizar"
+    "Nova aba Add. voz na Configuração",
+    "Adicione vozes da Fish Audio pelo ID e escolha o comando (!comando) usado no chat",
+    "Ícone com a capa da voz, botão de play para ouvir uma amostra e X para remover"
   ],
   "mandatory": false
 }

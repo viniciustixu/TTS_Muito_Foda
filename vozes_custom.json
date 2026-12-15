@@ -1428,5 +1428,18 @@
       "blacklist": [],
       "channel_blacklist": []
     }
+  },
+  {
+    "nome": "!blum",
+    "id": "d7a7231451764d3c9d495bb562e3240f",
+    "descricao": "Meme das lives",
+    "volume": 30,
+    "prosody": true,
+    "rules": {
+      "enabled": true,
+      "cooldown": 0,
+      "blacklist": [],
+      "channel_blacklist": []
+    }
   }
 ]
