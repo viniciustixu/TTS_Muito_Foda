@@ -2,12 +2,12 @@
   "version": "4.1.0",
   "url": "https://viniciustixu.github.io/TTS_Muito_Foda/home",
   "download": "https://viniciustixu.github.io/TTS_Muito_Foda/TTS_v4.1.0.zip",
-  "sha256": "f0f8e367234bf0eda118ba84f9ef27b248c98a2cf9dd0474cfbb577bf73c6d8a",
-  "size": 36896404,
+  "sha256": "f146edf57998b94a7d8c8c9ceb30db208a7038951bac9d8d4035c9346f2c0d15",
+  "size": 36898538,
   "notes": [
-    "Nova aba Add. voz na Configuração",
-    "Adicione vozes da Fish Audio pelo ID e escolha o comando (!comando) usado no chat",
-    "Ícone com a capa da voz, botão de play para ouvir uma amostra e X para remover"
+    "LabelFrame 'Adicionar voz' renomeado p/ 'Adicionar voz eu mesmo'",
+    "Ao deletar voz, apaga tambem arquivos locais (amostra .mp3 e capa .img)",
+    "Link 'como faz?' aponta p/ tutorial do site"
   ],
   "mandatory": false
 }
