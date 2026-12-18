@@ -1,13 +1,12 @@
 /*
  * Nav discreto no canto superior direito de todas as páginas
- * (Início · Vozes · Notas · Tutorial).
+ * (Início · Vozes · Notas · Avisos · Tutorial).
  *
  * Fica em position:absolute, sem fundo: não ocupa espaço no layout, então não
  * muda a altura de nenhuma página (a home é planejada para 1920x1080). Ele cabe
  * no respiro de cima das páginas e rola junto com elas.
  *
- * Uso: <script src="nav.js"></script> antes de </body>
- *      (na pasta tutorial/: <script src="../nav.js"></script>).
+ * Uso: <script src="nav.js"></script> antes de </body>.
  */
 (function () {
   var script = document.currentScript;
@@ -18,7 +17,8 @@
     { label: 'Início', href: 'home', match: ['', 'home', 'home.html', 'index.html'] },
     { label: 'Vozes', href: 'voices', match: ['voices', 'voices.html', 'vozes', 'vozes.html'] },
     { label: 'Notas', href: 'versions', match: ['versions', 'versions.html'] },
-    { label: 'Tutorial', href: 'tutorial/', match: ['tutorial'] },
+    { label: 'Avisos', href: 'notices', match: ['notices', 'notices.html', 'avisos', 'avisos.html'] },
+    { label: 'Tutorial', href: 'tutorial', match: ['tutorial', 'tutorial.html'] },
   ];
 
   // Página atual: primeiro trecho do caminho depois da raiz do site.

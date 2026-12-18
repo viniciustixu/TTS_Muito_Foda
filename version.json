@@ -1,19 +1,22 @@
 {
-  "version": "4.1.1",
+  "version": "4.1.2",
   "url": "https://viniciustixu.github.io/TTS_Muito_Foda/home",
-  "download": "https://viniciustixu.github.io/TTS_Muito_Foda/TTS_v4.1.1.zip",
-  "sha256": "ff6341761265910345b208fb6b3ae292a0af05c737df3bd5f0e73b3f6c3623a9",
-  "size": 38854420,
+  "download": "https://viniciustixu.github.io/TTS_Muito_Foda/TTS_v4.1.2.zip",
+  "sha256": "26fd78feb122e04c25b1ad00edd4619066ba84f7d9926b930c24f5beefaa0f26",
+  "size": 38865314,
   "notes": [
-    "Nova voz Edge: Thalita(BR) (pt-BR-ThalitaNeural)",
-    "Agora 10 combinacoes de voz principal/secundaria",
-    "Vozes adicionadas ficam trancadas (adicionar/remover/play/volume) enquanto o bot roda",
-    "Aba Chat: seletor de voz Edge no lugar do seletor de chave; chave em uso e saldo aparecem dentro da barra",
-    "Aba API's: barrinha de saldo ao lado de cada chave",
-    "Chat: mensagens com fundo alternado (branco/cinza)",
-    "Cards das vozes adicionadas com visual novo; amostra com play/pausa; clique no nome copia o comando",
-    "Corrigido: volume das vozes adicionadas agora e salvo entre sessoes e vale na leitura da live",
-    "Voz 11Labs mostra 'Sem API' quando nao ha chave ElevenLabs"
+    "Novo: avisos do site - aparece um botao 'N novos avisos' embaixo da barra verde; o clique abre o mural de avisos",
+    "Corrigido: @canal agora acha a live certa do canal (antes podia pegar outro video ou live de outro canal e 'perder a conexao')",
+    "Mensagens claras ao iniciar por @canal: canal offline, canal nao encontrado ou live com chat desativado",
+    "Se a live principal do canal estiver sem chat, usa outra live do mesmo canal que tenha chat",
+    "Corrigido: depois de um erro ao conectar (ex.: canal offline), o botao Iniciar voltava a nao funcionar",
+    "Voz 11Labs pode ser trocada com o bot rodando (igual a voz Edge)",
+    "Rodinha do mouse nao troca mais as vozes na aba Chat (evita troca acidental)",
+    "Aviso no chat quando a voz e trocada durante a live",
+    "Rodizio de chaves ElevenLabs volta a gastar primeiro a de menor saldo (troca quando sobram 200 ou menos)",
+    "Corrigido: excesso de pedidos simultaneos (429) nao derruba mais o ElevenLabs por 2 minutos",
+    "Substituicoes e usuarios banidos aceitam o nome com numeros (ex.: ph3lip3); as regras antigas sem numeros continuam valendo",
+    "Vozes do site tem prioridade: nao da para adicionar um !comando que o site ja tem, e a voz local com o mesmo comando e removida"
   ],
   "mandatory": false
 }

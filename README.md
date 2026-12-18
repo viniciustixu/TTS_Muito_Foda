@@ -7,7 +7,7 @@ Sistema de Text-to-Speech para chat ao vivo do YouTube com suporte a ElevenLabs 
 
 ## Download
 
-Baixe a versão mais recente em [TTS_v4.1.1.zip](https://viniciustixu.github.io/TTS_Muito_Foda/TTS_v4.1.1.zip).
+Baixe a versão mais recente em [TTS_v4.1.2.zip](https://viniciustixu.github.io/TTS_Muito_Foda/TTS_v4.1.2.zip).
 
 ## Funcionalidades
 
@@ -27,6 +27,6 @@ Baixe a versão mais recente em [TTS_v4.1.1.zip](https://viniciustixu.github.io/
 - Prevenção de múltiplas instâncias
 - Janela redimensionável
 
-## Histórico de Versões
+## Notas de Atualização
 
-Veja o [Histórico de Versões](https://viniciustixu.github.io/TTS_Muito_Foda/versions) completo e a [Lista de Vozes](https://viniciustixu.github.io/TTS_Muito_Foda/voices).
+Veja as [Notas de Atualização](https://viniciustixu.github.io/TTS_Muito_Foda/versions) completas e a [Lista de Vozes](https://viniciustixu.github.io/TTS_Muito_Foda/voices).
