@@ -693,6 +693,32 @@
     "prosody": false
   },
   {
+    "nome": "!cebolinha",
+    "id": "4305c58915854b59aa041c0f4c38afd9",
+    "descricao": "De Turma da Mônica",
+    "volume": 30,
+    "prosody": true,
+    "rules": {
+      "enabled": true,
+      "cooldown": 0,
+      "blacklist": [],
+      "channel_blacklist": []
+    }
+  },
+  {
+    "nome": "!mario",
+    "id": "4ad6d04ec39d4971b0153e876263fa45",
+    "descricao": "De Super Mario Bros. O Filme",
+    "volume": 30,
+    "prosody": true,
+    "rules": {
+      "enabled": true,
+      "cooldown": 0,
+      "blacklist": [],
+      "channel_blacklist": []
+    }
+  },
+  {
     "nome": "!luigi",
     "id": "e3d16e778fe3432a8f16299ef7f3b298",
     "descricao": "Melhor em inglês",
@@ -852,13 +878,6 @@
     "descricao": "Da DC Comics",
     "volume": 25,
     "prosody": true
-  },
-  {
-    "nome": "!jarvis",
-    "id": "a5b93aeddcc948c19ea04f0afe9d178c",
-    "descricao": "De Homem de Ferro",
-    "volume": 0,
-    "prosody": false
   },
   {
     "nome": "!patria",
@@ -1351,6 +1370,19 @@
     "prosody": false
   },
   {
+    "nome": "!papai_noel",
+    "id": "51f030d637c4492fbd0366a7a06fc342",
+    "descricao": "Especial de Natal",
+    "volume": 30,
+    "prosody": true,
+    "rules": {
+      "enabled": true,
+      "cooldown": 0,
+      "blacklist": [],
+      "channel_blacklist": []
+    }
+  },
+  {
     "nome": "!isabela",
     "id": "5661bf8cb97740fcb10d2f756abf7779",
     "descricao": "Voz feminina",
@@ -1398,19 +1430,6 @@
     "prosody": true,
     "rules": {
       "enabled": true,
-      "cooldown": 0,
-      "blacklist": [],
-      "channel_blacklist": []
-    }
-  },
-  {
-    "nome": "!viniba",
-    "id": "4e1b50d34fb2444fbd0118f4636c7dfd",
-    "descricao": "Meme das lives",
-    "volume": 10,
-    "prosody": true,
-    "rules": {
-      "enabled": false,
       "cooldown": 0,
       "blacklist": [],
       "channel_blacklist": []
