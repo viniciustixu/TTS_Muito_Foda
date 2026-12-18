@@ -1,13 +1,19 @@
 {
-  "version": "4.1.0",
+  "version": "4.1.1",
   "url": "https://viniciustixu.github.io/TTS_Muito_Foda/home",
-  "download": "https://viniciustixu.github.io/TTS_Muito_Foda/TTS_v4.1.0.zip",
-  "sha256": "f146edf57998b94a7d8c8c9ceb30db208a7038951bac9d8d4035c9346f2c0d15",
-  "size": 36898538,
+  "download": "https://viniciustixu.github.io/TTS_Muito_Foda/TTS_v4.1.1.zip",
+  "sha256": "ff6341761265910345b208fb6b3ae292a0af05c737df3bd5f0e73b3f6c3623a9",
+  "size": 38854420,
   "notes": [
-    "LabelFrame 'Adicionar voz' renomeado p/ 'Adicionar voz eu mesmo'",
-    "Ao deletar voz, apaga tambem arquivos locais (amostra .mp3 e capa .img)",
-    "Link 'como faz?' aponta p/ tutorial do site"
+    "Nova voz Edge: Thalita(BR) (pt-BR-ThalitaNeural)",
+    "Agora 10 combinacoes de voz principal/secundaria",
+    "Vozes adicionadas ficam trancadas (adicionar/remover/play/volume) enquanto o bot roda",
+    "Aba Chat: seletor de voz Edge no lugar do seletor de chave; chave em uso e saldo aparecem dentro da barra",
+    "Aba API's: barrinha de saldo ao lado de cada chave",
+    "Chat: mensagens com fundo alternado (branco/cinza)",
+    "Cards das vozes adicionadas com visual novo; amostra com play/pausa; clique no nome copia o comando",
+    "Corrigido: volume das vozes adicionadas agora e salvo entre sessoes e vale na leitura da live",
+    "Voz 11Labs mostra 'Sem API' quando nao ha chave ElevenLabs"
   ],
   "mandatory": false
 }
