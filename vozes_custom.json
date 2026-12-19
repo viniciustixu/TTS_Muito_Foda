@@ -1460,5 +1460,31 @@
       "blacklist": [],
       "channel_blacklist": []
     }
+  },
+  {
+    "nome": "!deb",
+    "id": "aee2c2ec1d0548288ae966b3e3d49ae4",
+    "descricao": "Meme das lives",
+    "volume": 30,
+    "prosody": true,
+    "rules": {
+      "enabled": true,
+      "cooldown": 0,
+      "blacklist": [],
+      "channel_blacklist": []
+    }
+  },
+  {
+    "nome": "!zerei",
+    "id": "223b5420ddfd4e798131a05cdc3a4326",
+    "descricao": "Meme das lives",
+    "volume": 30,
+    "prosody": true,
+    "rules": {
+      "enabled": true,
+      "cooldown": 0,
+      "blacklist": [],
+      "channel_blacklist": []
+    }
   }
 ]
