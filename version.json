@@ -1,22 +1,16 @@
 {
-  "version": "4.1.2",
+  "version": "4.1.3",
   "url": "https://viniciustixu.github.io/TTS_Muito_Foda/home",
-  "download": "https://viniciustixu.github.io/TTS_Muito_Foda/TTS_v4.1.2.zip",
-  "sha256": "26fd78feb122e04c25b1ad00edd4619066ba84f7d9926b930c24f5beefaa0f26",
-  "size": 38865314,
+  "download": "https://viniciustixu.github.io/TTS_Muito_Foda/TTS_v4.1.3.zip",
+  "sha256": "8297c17550775e751be62ca2e4a5a6fab2ea6e178aabbdaab35f2f0ba6fdeea5",
+  "size": 38871383,
   "notes": [
-    "Novo: avisos do site - aparece um botao 'N novos avisos' embaixo da barra verde; o clique abre o mural de avisos",
-    "Corrigido: @canal agora acha a live certa do canal (antes podia pegar outro video ou live de outro canal e 'perder a conexao')",
-    "Mensagens claras ao iniciar por @canal: canal offline, canal nao encontrado ou live com chat desativado",
-    "Se a live principal do canal estiver sem chat, usa outra live do mesmo canal que tenha chat",
-    "Corrigido: depois de um erro ao conectar (ex.: canal offline), o botao Iniciar voltava a nao funcionar",
-    "Voz 11Labs pode ser trocada com o bot rodando (igual a voz Edge)",
-    "Rodinha do mouse nao troca mais as vozes na aba Chat (evita troca acidental)",
-    "Aviso no chat quando a voz e trocada durante a live",
-    "Rodizio de chaves ElevenLabs volta a gastar primeiro a de menor saldo (troca quando sobram 200 ou menos)",
-    "Corrigido: excesso de pedidos simultaneos (429) nao derruba mais o ElevenLabs por 2 minutos",
-    "Substituicoes e usuarios banidos aceitam o nome com numeros (ex.: ph3lip3); as regras antigas sem numeros continuam valendo",
-    "Vozes do site tem prioridade: nao da para adicionar um !comando que o site ja tem, e a voz local com o mesmo comando e removida"
+    "Permissões de uso em Config > Filtros: ler todos, apenas membros e/ou moderadores",
+    "Escolha de saudar todos ou só os selecionados",
+    "Parar e dar play não sauda de novo quem já foi saudado",
+    "Clicar no número da versão abre as notas de atualização",
+    "Substituições não quebram mais os !comandos de voz",
+    "Botão de play e controle de volume das vozes custom mais suaves"
   ],
   "mandatory": false
 }
