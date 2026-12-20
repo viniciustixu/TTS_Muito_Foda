@@ -684,28 +684,28 @@
         loadingId = null;
       }
 
-      async function resolveUrl(v, forceFresh) {
-        // amostra local (vozes que a FishAudio não tem pronta)
-        if (v.samples === 0) return { url: 'amostras/' + v.id + '.mp3', local: true };
-
-        if (!forceFresh) {
-          if (v.task) return { url: TASK_AUDIO + v.task + '.mp3' };
-          if (v.audio) return { url: v.audio, signed: true };
+      // caminhos possíveis da amostra, em ordem: link público da task, link assinado da API, arquivo local.
+      // (o link público às vezes dá 404 — ex.: scooby_doo_2, hero — e o assinado funciona)
+      function candidateUrls(v) {
+        const urls = [];
+        if (v.samples !== 0) {
+          if (v.task) urls.push(TASK_AUDIO + v.task + '.mp3');
+          if (v.audio) urls.push(v.audio);
         }
+        urls.push('amostras/' + v.id + '.mp3');
+        return urls.filter((u, k) => u && urls.indexOf(u) === k);
+      }
 
-        // busca metadados de novo (url assinada é válida por 1h)
+      async function refreshMeta(v) {
         try {
           const m = await fetchMeta(v.id);
           Object.assign(v, m);
           meta[v.id] = m;
           updateSubtitle(v);
-          if (m.samples === 0) return { url: 'amostras/' + v.id + '.mp3', local: true };
-          if (m.task) return { url: TASK_AUDIO + m.task + '.mp3' };
-          if (m.audio) return { url: m.audio, signed: true };
-        } catch (e) {}
-
-        // último recurso: arquivo local, se existir
-        return { url: 'amostras/' + v.id + '.mp3', local: true };
+          return true;
+        } catch (e) {
+          return false;
+        }
       }
 
       async function togglePlay(i) {
@@ -725,33 +725,23 @@
         loadingId = i;
         setButton(i, spinIcon(), true);
 
-        let src;
-        try {
-          const resolved = await resolveUrl(v, false);
-          src = resolved.url;
-        } catch (e) {
-          src = null;
-        }
-        if (!src) {
-          loadingId = null;
-          setButton(i, playIcon(), false);
-          return;
-        }
+        // tenta cada caminho até um tocar; se todos falharem, busca os metadados de novo
+        // (o cache pode ser de antes da amostra existir, e o link assinado vale só 1h) e tenta de novo
+        let fila = candidateUrls(v);
+        let atualizou = false;
+        let src = fila.shift();
+        const tentados = new Set([src]);
 
         const a = new Audio();
         a.preload = 'auto';
-        let retried = false;
-        let started = false;
 
         a.addEventListener('playing', () => {
-          started = true;
           if (loadingId === i) loadingId = null;
           playingId = i;
           setButton(i, pauseIcon(), false);
         });
         a.addEventListener('pause', () => {
-          if (playingId === i && a.ended) setButton(i, playIcon(), false);
-          else if (playingId === i) setButton(i, playIcon(), false);
+          if (playingId === i) setButton(i, playIcon(), false);
         });
         a.addEventListener('ended', () => {
           if (playingId === i) {
@@ -761,21 +751,18 @@
         });
         a.addEventListener('error', async () => {
           if (audio !== a) return; // áudio antigo que foi substituído, ignora
-          // tenta uma vez com a URL assinada fresca
-          if (!retried) {
-            retried = true;
-            try {
-              const fresh = await resolveUrl(v, true);
-              // se o retry devolver a mesma URL (task público com 404, ex.: scooby_doo_2),
-              // usa a URL assinada que fetchMeta acabou de guardar em v.audio
-              const retryUrl = fresh.url && fresh.url !== src ? fresh.url : v.audio && v.audio !== src ? v.audio : null;
-              if (retryUrl) {
-                a.src = retryUrl;
-                a.load();
-                a.play().catch(() => {});
-                return;
-              }
-            } catch (e) {}
+          if (!fila.length && !atualizou) {
+            atualizou = true;
+            if (await refreshMeta(v)) fila = candidateUrls(v).filter((u) => !tentados.has(u)); // link assinado novo é outra URL
+          }
+          if (audio !== a) return;
+          if (fila.length) {
+            src = fila.shift();
+            tentados.add(src);
+            a.src = src;
+            a.load();
+            a.play().catch(() => {});
+            return;
           }
           if (playingId === i) playingId = null;
           if (loadingId === i) loadingId = null;
@@ -784,12 +771,7 @@
 
         audio = a;
         a.src = src;
-        a.play().catch(() => {
-          if (loadingId === i) {
-            loadingId = null;
-            setButton(i, playIcon(), false);
-          }
-        });
+        a.play().catch(() => {}); // falhas de carregamento são tratadas no evento 'error' (próximo caminho)
       }
 
       /* ---------- init ---------- */

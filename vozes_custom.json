@@ -1486,5 +1486,18 @@
       "blacklist": [],
       "channel_blacklist": []
     }
+  },
+  {
+    "nome": "!hero",
+    "id": "cc42901b713a4f7fb86884a7beada0bb",
+    "descricao": "Meme das lives",
+    "volume": 30,
+    "prosody": true,
+    "rules": {
+      "enabled": true,
+      "cooldown": 0,
+      "blacklist": [],
+      "channel_blacklist": []
+    }
   }
 ]
