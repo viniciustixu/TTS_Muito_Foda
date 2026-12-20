@@ -1499,5 +1499,18 @@
       "blacklist": [],
       "channel_blacklist": []
     }
+  },
+  {
+    "nome": "!bora",
+    "id": "c821847cbbf843e18d0c4f862c9f1f11",
+    "descricao": "Meme das lives",
+    "volume": 30,
+    "prosody": true,
+    "rules": {
+      "enabled": true,
+      "cooldown": 0,
+      "blacklist": [],
+      "channel_blacklist": []
+    }
   }
 ]
