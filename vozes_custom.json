@@ -1599,7 +1599,7 @@
     "descricao": "Meme das lives",
     "volume": 0,
     "prosody": false,
-    "model": "s3",
+    "model": "s2.1",
     "rules": {
       "enabled": true,
       "cooldown": 0,
