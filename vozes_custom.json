@@ -1512,5 +1512,18 @@
       "blacklist": [],
       "channel_blacklist": []
     }
+  },
+  {
+    "nome": "!klim",
+    "id": "582e5b6676814fad86480249e72e3f49",
+    "descricao": "Meme das lives",
+    "volume": 30,
+    "prosody": true,
+    "rules": {
+      "enabled": true,
+      "cooldown": 0,
+      "blacklist": [],
+      "channel_blacklist": []
+    }
   }
 ]
