@@ -1,11 +1,13 @@
 {
-  "version": "4.1.4",
+  "version": "4.1.5",
   "url": "https://viniciustixu.github.io/TTS_Muito_Foda/home",
-  "download": "https://viniciustixu.github.io/TTS_Muito_Foda/TTS_v4.1.4.zip",
-  "sha256": "aa550248ca349955043687ca0f145bd3876320b5ecd7bc3cb4972cc1bcacb49d",
-  "size": 38908656,
+  "download": "https://viniciustixu.github.io/TTS_Muito_Foda/TTS_v4.1.5.zip",
+  "sha256": "9f7f5f140c6639d6a69fc772b3984c941d09955094bfc3228666401aaf2e702e",
+  "size": 38910766,
   "notes": [
-    "Vozes customizadas agora usam o modelo S3 da Fish Audio"
+    "Cada voz customizada pode usar o modelo S3 ou S2.1 da Fish Audio",
+    "Vozes adicionadas pelo usuário usam o modelo S2.1",
+    "Visual da aba Substituições melhorado"
   ],
   "mandatory": false
 }
