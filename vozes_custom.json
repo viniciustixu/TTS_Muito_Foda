@@ -1641,7 +1641,7 @@
     "descricao": "Meme das lives",
     "volume": 30,
     "prosody": true,
-    "model": "s3",
+    "model": "s2.1",
     "rules": {
       "enabled": true,
       "cooldown": 0,
