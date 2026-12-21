@@ -1,6 +1,12 @@
 {
   "messages": [
     {
+      "id": 1797832566664421,
+      "title": "Emoções agora são interpretadas",
+      "date": "2026-12-21",
+      "message": "Experimente escrever prompts nas mensagens:\n```\n!dooley Qual a diferença entre a bota e a calça? [esperar 3 segundos] A bota a gente calça, a calça a gente bota.\n!monark [falando calmamente como um gentleman num jantar] acorda, já começou senhores.\n!coragem [se assustando] aaaaaaaaaah!\n```"
+    },
+    {
       "id": 213479824983745,
       "title": "Thalita fora do catálogo da Microsoft",
       "date": "2026-12-18",
