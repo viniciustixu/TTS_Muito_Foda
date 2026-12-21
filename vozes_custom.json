@@ -101,7 +101,7 @@
     "descricao": "De Pica-Pau",
     "volume": 30,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!dooley",
@@ -849,7 +849,7 @@
     "descricao": "De Resident Evil",
     "volume": 10,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!ashley",
@@ -857,7 +857,7 @@
     "descricao": "De Resident Evil",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!alice",
