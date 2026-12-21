@@ -1,16 +1,11 @@
 {
-  "version": "4.1.3",
+  "version": "4.1.4",
   "url": "https://viniciustixu.github.io/TTS_Muito_Foda/home",
-  "download": "https://viniciustixu.github.io/TTS_Muito_Foda/TTS_v4.1.3.zip",
-  "sha256": "8297c17550775e751be62ca2e4a5a6fab2ea6e178aabbdaab35f2f0ba6fdeea5",
-  "size": 38871383,
+  "download": "https://viniciustixu.github.io/TTS_Muito_Foda/TTS_v4.1.4.zip",
+  "sha256": "aa550248ca349955043687ca0f145bd3876320b5ecd7bc3cb4972cc1bcacb49d",
+  "size": 38908656,
   "notes": [
-    "Permissões de uso em Config > Filtros: ler todos, apenas membros e/ou moderadores",
-    "Escolha de saudar todos ou só os selecionados",
-    "Parar e dar play não sauda de novo quem já foi saudado",
-    "Clicar no número da versão abre as notas de atualização",
-    "Substituições não quebram mais os !comandos de voz",
-    "Botão de play e controle de volume das vozes custom mais suaves"
+    "Vozes customizadas agora usam o modelo S3 da Fish Audio"
   ],
   "mandatory": false
 }
