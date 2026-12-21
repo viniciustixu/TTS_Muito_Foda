@@ -5,7 +5,7 @@
     "descricao": "De Spy x Family",
     "volume": 25,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!chaves",
@@ -181,7 +181,7 @@
     "descricao": "De Dragon Ball",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!cell",
