@@ -653,11 +653,20 @@
           bindEmoCopy(panel);
         }
 
+        // hover só troca o grupo depois de 0,5s parado em cima (passar o mouse por cima não muda nada)
+        let hoverTimer = null;
         btns.forEach((btn) => {
           const i = +btn.dataset.group;
-          btn.addEventListener('mouseenter', () => showGroup(i));
+          btn.addEventListener('mouseenter', () => {
+            clearTimeout(hoverTimer);
+            hoverTimer = setTimeout(() => showGroup(i), 500);
+          });
+          btn.addEventListener('mouseleave', () => clearTimeout(hoverTimer));
           btn.addEventListener('focus', () => showGroup(i));
-          btn.addEventListener('click', () => showGroup(i));
+          btn.addEventListener('click', () => {
+            clearTimeout(hoverTimer);
+            showGroup(i);
+          });
         });
 
         showGroup(0);
