@@ -13,7 +13,7 @@
     "descricao": "De Chaves",
     "volume": 25,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!chaves_2",
@@ -21,7 +21,7 @@
     "descricao": "De Chaves",
     "volume": 20,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!seu_madruga",
@@ -29,7 +29,7 @@
     "descricao": "De Chaves",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!kiko",
@@ -37,7 +37,7 @@
     "descricao": "De Chaves",
     "volume": 40,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!dona_florinda",
@@ -45,7 +45,7 @@
     "descricao": "De Chaves",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!chris",
@@ -53,7 +53,7 @@
     "descricao": "De Todo Mundo Odeia o Chris",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!rochele",
@@ -61,7 +61,7 @@
     "descricao": "De Todo Mundo Odeia o Chris",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!greg",
@@ -69,7 +69,7 @@
     "descricao": "De Todo Mundo Odeia o Chris",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!zacarias",
@@ -77,7 +77,7 @@
     "descricao": "De Os Trapalhões",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!picapau",
@@ -85,7 +85,7 @@
     "descricao": "De Pica-Pau",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!narrador_picapau",
@@ -93,7 +93,7 @@
     "descricao": "Narrador",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!leoncio",
@@ -109,7 +109,7 @@
     "descricao": "De Pica-Pau",
     "volume": 45,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!ranheta",
@@ -117,7 +117,7 @@
     "descricao": "De Pica-Pau",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!ze_jacare",
@@ -125,7 +125,7 @@
     "descricao": "De Pica-Pau",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!bob_sponja",
@@ -133,7 +133,7 @@
     "descricao": "De Bob Esponja",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!bob_sponja_2",
@@ -141,7 +141,7 @@
     "descricao": "De Bob Esponja",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!sirigueijo",
@@ -149,7 +149,7 @@
     "descricao": "De Bob Esponja",
     "volume": 15,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!plankton",
@@ -157,7 +157,7 @@
     "descricao": "De Bob Esponja",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!goku",
@@ -165,7 +165,7 @@
     "descricao": "De Dragon Ball",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!vegeta",
@@ -173,7 +173,7 @@
     "descricao": "De Dragon Ball",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!gohan",
@@ -189,7 +189,7 @@
     "descricao": "De Dragon Ball",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!freezaptpt",
@@ -197,7 +197,7 @@
     "descricao": "De Dragon Ball",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!freeza",
@@ -205,7 +205,7 @@
     "descricao": "De Dragon Ball",
     "volume": 50,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!piccolo",
@@ -213,7 +213,7 @@
     "descricao": "De Dragon Ball",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!narrador_dragonball",
@@ -221,7 +221,7 @@
     "descricao": "De Dragon Ball",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!babidi",
@@ -229,7 +229,7 @@
     "descricao": "De Dragon Ball",
     "volume": -20,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!naruto",
@@ -237,7 +237,7 @@
     "descricao": "De Naruto",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!naruto_2",
@@ -245,7 +245,7 @@
     "descricao": "De Naruto",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!naruto_3",
@@ -253,7 +253,7 @@
     "descricao": "De Naruto",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!sasuke",
@@ -261,7 +261,7 @@
     "descricao": "De Naruto",
     "volume": 20,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!hinata",
@@ -269,7 +269,7 @@
     "descricao": "De Naruto",
     "volume": 25,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!tsunade",
@@ -277,7 +277,7 @@
     "descricao": "De Naruto",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!rock_lee",
@@ -285,7 +285,7 @@
     "descricao": "De Naruto",
     "volume": 15,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!maito_gai",
@@ -293,7 +293,7 @@
     "descricao": "De Naruto",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!maito_gai_triste",
@@ -301,7 +301,7 @@
     "descricao": "De Naruto",
     "volume": 5,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!kakashi",
@@ -309,7 +309,7 @@
     "descricao": "De Naruto",
     "volume": 5,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!zabuza",
@@ -317,7 +317,7 @@
     "descricao": "De Naruto",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!gojo",
@@ -325,7 +325,7 @@
     "descricao": "De Jujutsu Kaisen",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!gojo_2",
@@ -333,7 +333,7 @@
     "descricao": "De Jujutsu Kaisen",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!gojo_3",
@@ -341,7 +341,7 @@
     "descricao": "De Jujutsu Kaisen",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!satoru_gojo",
@@ -349,7 +349,7 @@
     "descricao": "De Jujutsu Kaisen",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!sukuna",
@@ -357,7 +357,7 @@
     "descricao": "De Jujutsu Kaisen",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!sukuna_2",
@@ -365,7 +365,7 @@
     "descricao": "De Jujutsu Kaisen",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!sukuna_3",
@@ -373,7 +373,7 @@
     "descricao": "De Jujutsu Kaisen",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!megumi",
@@ -381,7 +381,7 @@
     "descricao": "De Jujutsu Kaisen",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!shinobu",
@@ -389,7 +389,7 @@
     "descricao": "De Demon Slayer",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!mitsuri",
@@ -397,7 +397,7 @@
     "descricao": "De Demon Slayer",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!lawliet",
@@ -405,7 +405,7 @@
     "descricao": "De Death Note",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!lawliet_2",
@@ -413,7 +413,7 @@
     "descricao": "De Death Note",
     "volume": 15,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!misa_amane",
@@ -421,7 +421,7 @@
     "descricao": "De Death Note",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!ryuk",
@@ -429,7 +429,7 @@
     "descricao": "De Death Note",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!itoshi_sae",
@@ -437,7 +437,7 @@
     "descricao": "De Blue Lock",
     "volume": 5,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!bachira",
@@ -445,7 +445,7 @@
     "descricao": "De Blue Lock",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!ash",
@@ -453,7 +453,7 @@
     "descricao": "De Pokémon",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!kaiba",
@@ -461,7 +461,7 @@
     "descricao": "De Yu-Gi-Oh!",
     "volume": 10,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!yugi",
@@ -469,7 +469,7 @@
     "descricao": "De Yu-Gi-Oh!",
     "volume": 10,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!hika_inoue",
@@ -477,7 +477,7 @@
     "descricao": "De Seraph of the End",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!jotaro",
@@ -485,7 +485,7 @@
     "descricao": "De Jojo's",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!dio",
@@ -493,7 +493,7 @@
     "descricao": "De Jojo's",
     "volume": 5,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!zerotwo",
@@ -501,7 +501,7 @@
     "descricao": "De Darling in the Franxx",
     "volume": 10,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!miku",
@@ -509,7 +509,7 @@
     "descricao": "Vocaloid",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!miku_2",
@@ -517,7 +517,7 @@
     "descricao": "Vocaloid",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!miku_3",
@@ -525,7 +525,7 @@
     "descricao": "Vocaloid",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!teto",
@@ -533,7 +533,7 @@
     "descricao": "UTAU / Vocaloid",
     "volume": -5,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!rick",
@@ -541,7 +541,7 @@
     "descricao": "De Rick and Morty",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!rick_2",
@@ -549,7 +549,7 @@
     "descricao": "De Rick and Morty",
     "volume": 5,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!evil_morty",
@@ -557,7 +557,7 @@
     "descricao": "De Rick and Morty",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!scooby_doo",
@@ -565,7 +565,7 @@
     "descricao": "De Scooby-Doo",
     "volume": 15,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!scooby_doo_2",
@@ -573,7 +573,7 @@
     "descricao": "De Scooby-Doo",
     "volume": 25,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!salsicha",
@@ -581,7 +581,7 @@
     "descricao": "De Scooby-Doo",
     "volume": 15,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!velma",
@@ -589,7 +589,7 @@
     "descricao": "De Scooby-Doo",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!pernalonga",
@@ -597,7 +597,7 @@
     "descricao": "De Looney Tunes",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!pernalonga_2",
@@ -605,7 +605,7 @@
     "descricao": "De Looney Tunes",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!pernalonga_3",
@@ -613,7 +613,7 @@
     "descricao": "De Looney Tunes",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!patolino",
@@ -621,7 +621,7 @@
     "descricao": "De Looney Tunes",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!homer_simpson",
@@ -629,7 +629,7 @@
     "descricao": "De Os Simpsons",
     "volume": 15,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!homer_simpson_2",
@@ -637,7 +637,7 @@
     "descricao": "De Os Simpsons",
     "volume": 20,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!peter_griffin",
@@ -645,7 +645,7 @@
     "descricao": "De Family Guy",
     "volume": 20,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!cartman",
@@ -653,7 +653,7 @@
     "descricao": "De South Park",
     "volume": 35,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!fluttershy",
@@ -661,7 +661,7 @@
     "descricao": "De My Little Pony",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!fluttershy_2",
@@ -669,7 +669,7 @@
     "descricao": "De My Little Pony",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!twilight",
@@ -677,7 +677,7 @@
     "descricao": "De My Little Pony",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!rarity",
@@ -685,7 +685,7 @@
     "descricao": "De My Little Pony",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!sunny",
@@ -693,7 +693,7 @@
     "descricao": "De My Little Pony",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!pato_donald",
@@ -701,7 +701,7 @@
     "descricao": "Da Disney",
     "volume": 35,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!coragem",
@@ -709,7 +709,7 @@
     "descricao": "De Coragem, o Cão Covarde",
     "volume": 25,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!gumball",
@@ -717,7 +717,7 @@
     "descricao": "De O Incrível Mundo Gumball",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!mcqueen",
@@ -725,7 +725,7 @@
     "descricao": "De Carros",
     "volume": 25,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!buzz",
@@ -733,7 +733,7 @@
     "descricao": "De Toy Story",
     "volume": 90,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!madagascar",
@@ -741,7 +741,7 @@
     "descricao": "De Madagascar",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!sid",
@@ -749,7 +749,7 @@
     "descricao": "De A Era do Gelo",
     "volume": 35,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!alvin",
@@ -757,7 +757,7 @@
     "descricao": "De Alvin e os Esquilos",
     "volume": 40,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!theodore",
@@ -765,7 +765,7 @@
     "descricao": "De Alvin e os Esquilos",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!dora",
@@ -773,7 +773,7 @@
     "descricao": "De Dora a Aventureira",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!gwen_tenysson",
@@ -781,7 +781,7 @@
     "descricao": "De Ben 10",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!irmão_do_jorel",
@@ -789,7 +789,7 @@
     "descricao": "De Irmão do Jorel",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!cebolinha",
@@ -797,7 +797,7 @@
     "descricao": "De Turma da Mônica",
     "volume": 30,
     "prosody": false,
-    "model": "s3",
+    "model": "s2.1",
     "rules": {
       "enabled": true,
       "cooldown": 0,
@@ -811,7 +811,7 @@
     "descricao": "De Super Mario Bros. O Filme",
     "volume": 30,
     "prosody": false,
-    "model": "s3",
+    "model": "s2.1",
     "rules": {
       "enabled": true,
       "cooldown": 0,
@@ -825,7 +825,7 @@
     "descricao": "Melhor em inglês",
     "volume": -60,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!cj",
@@ -833,7 +833,7 @@
     "descricao": "Melhor em inglês",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!big_smoke",
@@ -841,7 +841,7 @@
     "descricao": "Melhor em inglês",
     "volume": 10,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!leon",
@@ -865,7 +865,7 @@
     "descricao": "De Resident Evil",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!mercador",
@@ -873,7 +873,7 @@
     "descricao": "De Resident Evil",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!mercador_remake",
@@ -881,7 +881,7 @@
     "descricao": "De Resident Evil",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!kratos",
@@ -889,7 +889,7 @@
     "descricao": "De God of War",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!kratosstr",
@@ -897,7 +897,7 @@
     "descricao": "De God of War",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!lux",
@@ -905,7 +905,7 @@
     "descricao": "De League of Legends",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!braum",
@@ -913,7 +913,7 @@
     "descricao": "De League of Legends",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!ziggs",
@@ -921,7 +921,7 @@
     "descricao": "De League of Legends",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!evellyn",
@@ -929,7 +929,7 @@
     "descricao": "De League of Legends",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!sonic",
@@ -937,7 +937,7 @@
     "descricao": "De Sonic",
     "volume": 20,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!eggman",
@@ -945,7 +945,7 @@
     "descricao": "De Sonic",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!geralt",
@@ -953,7 +953,7 @@
     "descricao": "De The Witcher",
     "volume": 25,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!mortal_kombat",
@@ -961,7 +961,7 @@
     "descricao": "Melhor com palavras únicas",
     "volume": -5,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!mita",
@@ -969,7 +969,7 @@
     "descricao": "De MiSide",
     "volume": 10,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!aranha",
@@ -977,7 +977,7 @@
     "descricao": "De Homem-Aranha",
     "volume": 55,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!aranha_2",
@@ -985,7 +985,7 @@
     "descricao": "De Homem-Aranha",
     "volume": 10,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!deadpool",
@@ -993,7 +993,7 @@
     "descricao": "De Deadpool",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!coringa",
@@ -1001,7 +1001,7 @@
     "descricao": "Da DC Comics",
     "volume": 25,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!patria",
@@ -1009,7 +1009,7 @@
     "descricao": "De The Boys",
     "volume": 50,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!trem_bala",
@@ -1017,7 +1017,7 @@
     "descricao": "De The Boys",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!walterwhite",
@@ -1025,7 +1025,7 @@
     "descricao": "De Breaking Bad",
     "volume": 5,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!house",
@@ -1033,7 +1033,7 @@
     "descricao": "De Dr. House",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!tommy_shelby",
@@ -1041,7 +1041,7 @@
     "descricao": "De Peaky Blinders",
     "volume": 35,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!sam",
@@ -1049,7 +1049,7 @@
     "descricao": "De Sobrenatural",
     "volume": 20,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!dean",
@@ -1057,7 +1057,7 @@
     "descricao": "De Sobrenatural",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!capitao",
@@ -1065,7 +1065,7 @@
     "descricao": "De Tropa de Elite",
     "volume": 10,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!bilbo",
@@ -1073,7 +1073,7 @@
     "descricao": "De O Senhor dos Anéis",
     "volume": 15,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!gato_de_botas",
@@ -1081,7 +1081,7 @@
     "descricao": "De Shrek",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!pinoquio",
@@ -1089,7 +1089,7 @@
     "descricao": "De Shrek",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!harry",
@@ -1097,7 +1097,7 @@
     "descricao": "De Harry Potter",
     "volume": 30,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!dumbledore",
@@ -1105,7 +1105,7 @@
     "descricao": "De Harry Potter",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!hermione",
@@ -1113,7 +1113,7 @@
     "descricao": "De Harry Potter",
     "volume": 15,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!will_smith",
@@ -1121,7 +1121,7 @@
     "descricao": "De Eu sou a Lenda",
     "volume": 40,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!brenda",
@@ -1129,7 +1129,7 @@
     "descricao": "De Todo mundo em Panico",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!navi",
@@ -1137,7 +1137,7 @@
     "descricao": "De Zelda (inglês)",
     "volume": 15,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!saocipriano",
@@ -1145,7 +1145,7 @@
     "descricao": "Narrador",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!cid_moreira",
@@ -1153,7 +1153,7 @@
     "descricao": "Narrador",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!narrador_historias",
@@ -1161,7 +1161,7 @@
     "descricao": "Narrador",
     "volume": 10,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!contos_terror",
@@ -1169,7 +1169,7 @@
     "descricao": "Narrador",
     "volume": 5,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!impacto",
@@ -1177,7 +1177,7 @@
     "descricao": "Narrador",
     "volume": -5,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!alberto",
@@ -1185,7 +1185,7 @@
     "descricao": "Narrador",
     "volume": -50,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!voz_grossa",
@@ -1193,7 +1193,7 @@
     "descricao": "Narrador",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!waldo",
@@ -1201,7 +1201,7 @@
     "descricao": "Narrador",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!waldo_2",
@@ -1209,7 +1209,7 @@
     "descricao": "Narrador",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!silvio_santos",
@@ -1217,7 +1217,7 @@
     "descricao": "Apresentador de TV",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!faustão",
@@ -1225,7 +1225,7 @@
     "descricao": "Apresentador de TV",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!alborghetti",
@@ -1233,7 +1233,7 @@
     "descricao": "Apresentador de TV",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!jacquin",
@@ -1241,7 +1241,7 @@
     "descricao": "Apresentador de TV",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!ratinho",
@@ -1249,7 +1249,7 @@
     "descricao": "Apresentador de TV",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!sbt",
@@ -1257,7 +1257,7 @@
     "descricao": "Emissora de TV",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!galvao_bueno",
@@ -1265,7 +1265,7 @@
     "descricao": "Narrador esportivo",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!craque_neto",
@@ -1273,7 +1273,7 @@
     "descricao": "Comentarista esportivo",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!bonner",
@@ -1281,7 +1281,7 @@
     "descricao": "Jornalista",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!globinho",
@@ -1289,7 +1289,7 @@
     "descricao": "Vinheta de TV",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!lula",
@@ -1297,7 +1297,7 @@
     "descricao": "Político",
     "volume": 10,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!lula_2",
@@ -1305,7 +1305,7 @@
     "descricao": "Político",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!bolsonaro",
@@ -1313,7 +1313,7 @@
     "descricao": "Político",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!eneas",
@@ -1321,7 +1321,7 @@
     "descricao": "Político",
     "volume": -5,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!dilma",
@@ -1329,7 +1329,7 @@
     "descricao": "Político",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!manoel_gomes",
@@ -1337,7 +1337,7 @@
     "descricao": "Cantor",
     "volume": 20,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!michael_jackson",
@@ -1345,7 +1345,7 @@
     "descricao": "Cantor",
     "volume": 20,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!michael_jackson_2",
@@ -1353,7 +1353,7 @@
     "descricao": "Cantor",
     "volume": 25,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!michael_jackson_3",
@@ -1361,7 +1361,7 @@
     "descricao": "Cantor",
     "volume": 5,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!mano_brown",
@@ -1369,7 +1369,7 @@
     "descricao": "Rapper",
     "volume": 10,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!neymar",
@@ -1377,7 +1377,7 @@
     "descricao": "Jogador de futebol",
     "volume": 20,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!cristiano_ronaldo",
@@ -1385,7 +1385,7 @@
     "descricao": "Jogador de futebol",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!cortella",
@@ -1393,7 +1393,7 @@
     "descricao": "Filósofo",
     "volume": 45,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!cortella_2",
@@ -1401,7 +1401,7 @@
     "descricao": "Filósofo",
     "volume": 30,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!serjão_foguetes",
@@ -1409,7 +1409,7 @@
     "descricao": "Divulgador científico",
     "volume": 5,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!ibere",
@@ -1417,7 +1417,7 @@
     "descricao": "Manual do Mundo",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!casimiro",
@@ -1425,7 +1425,7 @@
     "descricao": "Streamer",
     "volume": -5,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!super_xandão",
@@ -1433,7 +1433,7 @@
     "descricao": "Streamer",
     "volume": -15,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!mrbeast",
@@ -1441,7 +1441,7 @@
     "descricao": "Youtuber",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!vinheteiro",
@@ -1449,7 +1449,7 @@
     "descricao": "Youtuber",
     "volume": 10,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!jj",
@@ -1457,7 +1457,7 @@
     "descricao": "Youtuber",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!davy_jones",
@@ -1465,7 +1465,7 @@
     "descricao": "Youtuber",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!eslen",
@@ -1473,7 +1473,7 @@
     "descricao": "Youtuber",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!nando_moura",
@@ -1481,7 +1481,7 @@
     "descricao": "Youtuber",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!monark",
@@ -1489,7 +1489,7 @@
     "descricao": "Youtuber",
     "volume": -20,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!felipe_neto",
@@ -1497,7 +1497,7 @@
     "descricao": "Youtuber",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!luan_gameplays",
@@ -1505,7 +1505,7 @@
     "descricao": "Youtuber",
     "volume": -20,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!luva",
@@ -1513,7 +1513,7 @@
     "descricao": "Youtuber",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!serjão_berranteiro",
@@ -1521,7 +1521,7 @@
     "descricao": "Meme da internet",
     "volume": -5,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!carlinhos",
@@ -1537,7 +1537,7 @@
     "descricao": "Meme da internet",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!away",
@@ -1545,7 +1545,7 @@
     "descricao": "Humorista",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!tiringa",
@@ -1553,7 +1553,7 @@
     "descricao": "Humorista",
     "volume": 0,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!michael_caio",
@@ -1561,7 +1561,7 @@
     "descricao": "De Eu, a Patroa e as Crianças",
     "volume": 10,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!papai_noel",
@@ -1569,7 +1569,7 @@
     "descricao": "Especial de Natal",
     "volume": 30,
     "prosody": false,
-    "model": "s3",
+    "model": "s2.1",
     "rules": {
       "enabled": true,
       "cooldown": 0,
@@ -1583,7 +1583,7 @@
     "descricao": "Voz feminina",
     "volume": 40,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!tiktok",
@@ -1591,7 +1591,7 @@
     "descricao": "Voz do TikTok",
     "volume": 10,
     "prosody": false,
-    "model": "s3"
+    "model": "s2.1"
   },
   {
     "nome": "!youtube",
@@ -1613,7 +1613,7 @@
     "descricao": "Meme das lives",
     "volume": 0,
     "prosody": false,
-    "model": "s3",
+    "model": "s2.1",
     "rules": {
       "enabled": true,
       "cooldown": 0,
@@ -1627,7 +1627,7 @@
     "descricao": "Meme das lives",
     "volume": 30,
     "prosody": false,
-    "model": "s3",
+    "model": "s2.1",
     "rules": {
       "enabled": true,
       "cooldown": 0,
@@ -1655,7 +1655,7 @@
     "descricao": "Meme das lives",
     "volume": 30,
     "prosody": false,
-    "model": "s3",
+    "model": "s2.1",
     "rules": {
       "enabled": true,
       "cooldown": 0,
@@ -1669,7 +1669,7 @@
     "descricao": "Meme das lives",
     "volume": 30,
     "prosody": false,
-    "model": "s3",
+    "model": "s2.1",
     "rules": {
       "enabled": true,
       "cooldown": 0,
@@ -1683,7 +1683,7 @@
     "descricao": "Meme das lives",
     "volume": 30,
     "prosody": false,
-    "model": "s3",
+    "model": "s2.1",
     "rules": {
       "enabled": true,
       "cooldown": 0,
@@ -1697,7 +1697,7 @@
     "descricao": "Meme das lives",
     "volume": 30,
     "prosody": false,
-    "model": "s3",
+    "model": "s2.1",
     "rules": {
       "enabled": true,
       "cooldown": 0,
@@ -1711,7 +1711,7 @@
     "descricao": "Meme das lives",
     "volume": 30,
     "prosody": false,
-    "model": "s3",
+    "model": "s2.1",
     "rules": {
       "enabled": true,
       "cooldown": 0,
@@ -1725,7 +1725,7 @@
     "descricao": "Meme das lives",
     "volume": 30,
     "prosody": false,
-    "model": "s3",
+    "model": "s2.1",
     "rules": {
       "enabled": true,
       "cooldown": 0,
