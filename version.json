@@ -1,13 +1,13 @@
 {
-  "version": "4.1.5",
+  "version": "4.1.6",
   "url": "https://viniciustixu.github.io/TTS_Muito_Foda/home",
-  "download": "https://viniciustixu.github.io/TTS_Muito_Foda/TTS_v4.1.5.zip",
-  "sha256": "9f7f5f140c6639d6a69fc772b3984c941d09955094bfc3228666401aaf2e702e",
-  "size": 38910766,
+  "download": "https://viniciustixu.github.io/TTS_Muito_Foda/TTS_v4.1.6.zip",
+  "sha256": "4448e6ee2fbb89179a2db15ba4f4a8cb4d28d231bc96cb7e9743bea17afddb09",
+  "size": 38905812,
   "notes": [
-    "Cada voz customizada pode usar o modelo S3 ou S2.1 da Fish Audio",
-    "Vozes adicionadas pelo usuário usam o modelo S2.1",
-    "Visual da aba Substituições melhorado"
+    "Leitura do chat mais rápida (consulta a cada 2s)",
+    "A voz da Thalita está parcialmente de volta",
+    "Rollback das vozes customizadas mais expressivas, devido à grande lentidão do modelo"
   ],
   "mandatory": false
 }
