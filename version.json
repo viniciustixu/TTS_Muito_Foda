@@ -1,13 +1,12 @@
 {
-  "version": "4.1.6",
+  "version": "4.1.7",
   "url": "https://viniciustixu.github.io/TTS_Muito_Foda/home",
-  "download": "https://viniciustixu.github.io/TTS_Muito_Foda/TTS_v4.1.6.zip",
-  "sha256": "4448e6ee2fbb89179a2db15ba4f4a8cb4d28d231bc96cb7e9743bea17afddb09",
-  "size": 38905812,
+  "download": "https://viniciustixu.github.io/TTS_Muito_Foda/TTS_v4.1.7.zip",
+  "sha256": "ffabc8c56a884159b0984dbaa93f5d2705e751f842bf2af4706cb2814eff6518",
+  "size": 38911283,
   "notes": [
-    "Leitura do chat mais rápida (consulta a cada 2s)",
-    "A voz da Thalita está parcialmente de volta",
-    "Rollback das vozes customizadas mais expressivas, devido à grande lentidão do modelo"
+    "Volume das vozes customizadas agora em decibéis (dB), de -30 a +20",
+    "Vozes amplificadas distorcem menos nos picos"
   ],
   "mandatory": false
 }
