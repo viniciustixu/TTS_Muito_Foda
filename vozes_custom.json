@@ -4,7 +4,7 @@
     "id": "ffe41701970d4b339ef7906300716f99",
     "descricao": "De Spy x Family",
     "volume": 25,
-    "prosody": false,
+    "volume_db": 13.3,
     "model": "s2.1"
   },
   {
@@ -12,7 +12,7 @@
     "id": "1b33bafff1f148539bfb06344126b25a",
     "descricao": "De Chaves",
     "volume": 25,
-    "prosody": false,
+    "volume_db": 8.1,
     "model": "s2.1"
   },
   {
@@ -20,7 +20,7 @@
     "id": "8548d3e9d4e74482a648a7c276d89294",
     "descricao": "De Chaves",
     "volume": 20,
-    "prosody": false,
+    "volume_db": 0.4,
     "model": "s2.1"
   },
   {
@@ -28,7 +28,7 @@
     "id": "19df78d004434c8ba050561d5c5a86ec",
     "descricao": "De Chaves",
     "volume": 0,
-    "prosody": false,
+    "volume_db": -0.9,
     "model": "s2.1"
   },
   {
@@ -36,7 +36,7 @@
     "id": "82ac332bc1c141d08cc61fd0f0d6547a",
     "descricao": "De Chaves",
     "volume": 40,
-    "prosody": false,
+    "volume_db": 9.4,
     "model": "s2.1"
   },
   {
@@ -44,7 +44,7 @@
     "id": "d1e3618cd0954216a980e560a5e057e1",
     "descricao": "De Chaves",
     "volume": 0,
-    "prosody": false,
+    "volume_db": -0.7,
     "model": "s2.1"
   },
   {
@@ -52,7 +52,7 @@
     "id": "d65c6d85022b46458b9d2347769c0766",
     "descricao": "De Todo Mundo Odeia o Chris",
     "volume": 0,
-    "prosody": false,
+    "volume_db": 2.1,
     "model": "s2.1"
   },
   {
@@ -60,7 +60,7 @@
     "id": "898d96e6765e466191e21dbfba19dd99",
     "descricao": "De Todo Mundo Odeia o Chris",
     "volume": 0,
-    "prosody": false,
+    "volume_db": 4.1,
     "model": "s2.1"
   },
   {
@@ -68,7 +68,7 @@
     "id": "673faf8a9c4142a8b207cf5b9e574015",
     "descricao": "De Todo Mundo Odeia o Chris",
     "volume": 0,
-    "prosody": false,
+    "volume_db": 3.4,
     "model": "s2.1"
   },
   {
@@ -76,7 +76,7 @@
     "id": "477ac709f92d473eb305bc00a8b842e9",
     "descricao": "De Os Trapalhões",
     "volume": 0,
-    "prosody": false,
+    "volume_db": 0.7,
     "model": "s2.1"
   },
   {
@@ -84,7 +84,7 @@
     "id": "5160b0e8ca854d7e94403b2500ee582b",
     "descricao": "De Pica-Pau",
     "volume": 0,
-    "prosody": false,
+    "volume_db": 8.1,
     "model": "s2.1"
   },
   {
@@ -92,7 +92,7 @@
     "id": "c9a66cf48edb41bfb2f6e781d021ed5b",
     "descricao": "Narrador",
     "volume": 0,
-    "prosody": false,
+    "volume_db": -0.3,
     "model": "s2.1"
   },
   {
@@ -100,7 +100,7 @@
     "id": "c1b473938ac3410b90389c6ad079f7a4",
     "descricao": "De Pica-Pau",
     "volume": 30,
-    "prosody": false,
+    "volume_db": -1,
     "model": "s2.1"
   },
   {
@@ -108,7 +108,7 @@
     "id": "51707cc7bfa040f186cabf89ffe41e35",
     "descricao": "De Pica-Pau",
     "volume": 45,
-    "prosody": false,
+    "volume_db": 13.8,
     "model": "s2.1"
   },
   {
@@ -116,7 +116,7 @@
     "id": "56cd99bc621c44098cc1cbd72a578fde",
     "descricao": "De Pica-Pau",
     "volume": 0,
-    "prosody": false,
+    "volume_db": -2.3,
     "model": "s2.1"
   },
   {
@@ -124,7 +124,7 @@
     "id": "b70e532971ab4a618401b170ad3c226c",
     "descricao": "De Pica-Pau",
     "volume": 0,
-    "prosody": false,
+    "volume_db": -3.6,
     "model": "s2.1"
   },
   {
@@ -132,7 +132,7 @@
     "id": "01b057e7592b4b97a6963423f91f5e22",
     "descricao": "De Bob Esponja",
     "volume": 0,
-    "prosody": false,
+    "volume_db": 9.4,
     "model": "s2.1"
   },
   {
@@ -140,7 +140,7 @@
     "id": "8b9c7b29c75b4198aba8cc0457cd2030",
     "descricao": "De Bob Esponja",
     "volume": 0,
-    "prosody": false,
+    "volume_db": 3.9,
     "model": "s2.1"
   },
   {
@@ -148,7 +148,7 @@
     "id": "feb8db8e9f364804a7759663359a483e",
     "descricao": "De Bob Esponja",
     "volume": 15,
-    "prosody": false,
+    "volume_db": 9,
     "model": "s2.1"
   },
   {
@@ -156,7 +156,7 @@
     "id": "84300d9b3d524313b5eebea451b4821f",
     "descricao": "De Bob Esponja",
     "volume": 0,
-    "prosody": false,
+    "volume_db": 3.8,
     "model": "s2.1"
   },
   {
@@ -164,7 +164,7 @@
     "id": "dece2a4c7f8d476b8da3c3a6707298d4",
     "descricao": "De Dragon Ball",
     "volume": 0,
-    "prosody": false,
+    "volume_db": 3.7,
     "model": "s2.1"
   },
   {
@@ -172,7 +172,7 @@
     "id": "271b68dee5ec48038689e067f53df1a6",
     "descricao": "De Dragon Ball",
     "volume": 0,
-    "prosody": false,
+    "volume_db": -1.1,
     "model": "s2.1"
   },
   {
@@ -180,7 +180,7 @@
     "id": "f8f4f6ebba814970998f60c7f78503f2",
     "descricao": "De Dragon Ball",
     "volume": 0,
-    "prosody": false,
+    "volume_db": 1.2,
     "model": "s2.1"
   },
   {
@@ -188,7 +188,7 @@
     "id": "63c6e3aa2d834a1198c4cf53e04c507e",
     "descricao": "De Dragon Ball",
     "volume": 0,
-    "prosody": false,
+    "volume_db": 5.3,
     "model": "s2.1"
   },
   {
@@ -196,7 +196,7 @@
     "id": "aa93d0a7223f4dcdbede634e35156933",
     "descricao": "De Dragon Ball",
     "volume": 0,
-    "prosody": false,
+    "volume_db": 2.5,
     "model": "s2.1"
   },
   {
@@ -204,7 +204,7 @@
     "id": "3173a6f65bb44479be322e001b0ff2a2",
     "descricao": "De Dragon Ball",
     "volume": 50,
-    "prosody": false,
+    "volume_db": 15,
     "model": "s2.1"
   },
   {
@@ -212,7 +212,7 @@
     "id": "c1a2624e350042f693becb8ef0aa02f3",
     "descricao": "De Dragon Ball",
     "volume": 0,
-    "prosody": false,
+    "volume_db": 7.3,
     "model": "s2.1"
   },
   {
@@ -220,7 +220,7 @@
     "id": "97dae7d16fe84be995f10d3f29542ba1",
     "descricao": "De Dragon Ball",
     "volume": 0,
-    "prosody": false,
+    "volume_db": 3.2,
     "model": "s2.1"
   },
   {
@@ -228,7 +228,7 @@
     "id": "d8e9b9b2b11d4196b2f4ecdb0b660169",
     "descricao": "De Dragon Ball",
     "volume": -20,
-    "prosody": false,
+    "volume_db": -4.9,
     "model": "s2.1"
   },
   {
@@ -236,7 +236,7 @@
     "id": "bcb3ac264a124959a52c762a9ccb4ae2",
     "descricao": "De Naruto",
     "volume": 0,
-    "prosody": false,
+    "volume_db": 6.2,
     "model": "s2.1"
   },
   {
@@ -244,7 +244,7 @@
     "id": "d339e19362fc42dc8e3f4a6be653ff83",
     "descricao": "De Naruto",
     "volume": 0,
-    "prosody": false,
+    "volume_db": 11.9,
     "model": "s2.1"
   },
   {
@@ -252,7 +252,7 @@
     "id": "a77c3b29025d4166b487205b4eb7fa5b",
     "descricao": "De Naruto",
     "volume": 0,
-    "prosody": false,
+    "volume_db": 3.5,
     "model": "s2.1"
   },
   {
@@ -260,7 +260,7 @@
     "id": "ba8d2df5c9744ec89cd80399fd41e2f2",
     "descricao": "De Naruto",
     "volume": 20,
-    "prosody": false,
+    "volume_db": 7,
     "model": "s2.1"
   },
   {
@@ -268,7 +268,7 @@
     "id": "9bf82ae115c049e0ba853a2813cb6ead",
     "descricao": "De Naruto",
     "volume": 25,
-    "prosody": false,
+    "volume_db": 9.9,
     "model": "s2.1"
   },
   {
@@ -276,7 +276,7 @@
     "id": "5fb01991253b418ca095be6e69798caf",
     "descricao": "De Naruto",
     "volume": 0,
-    "prosody": false,
+    "volume_db": 9.4,
     "model": "s2.1"
   },
   {
@@ -284,7 +284,7 @@
     "id": "34a7006fe942447790d5e12a0f2cc13c",
     "descricao": "De Naruto",
     "volume": 15,
-    "prosody": false,
+    "volume_db": -2.4,
     "model": "s2.1"
   },
   {
@@ -292,7 +292,7 @@
     "id": "16710ec3b2764cf8a1fe36effb93dcbe",
     "descricao": "De Naruto",
     "volume": 0,
-    "prosody": false,
+    "volume_db": -1.8,
     "model": "s2.1"
   },
   {
@@ -300,7 +300,7 @@
     "id": "3b685c3bf6e748f29f7de2031b92c3ab",
     "descricao": "De Naruto",
     "volume": 5,
-    "prosody": false,
+    "volume_db": -2.3,
     "model": "s2.1"
   },
   {
@@ -308,7 +308,7 @@
     "id": "160cd0c2f8b448339211889edb51794a",
     "descricao": "De Naruto",
     "volume": 5,
-    "prosody": false,
+    "volume_db": 2.8,
     "model": "s2.1"
   },
   {
@@ -316,7 +316,7 @@
     "id": "ed06a5a86a1a45c0ae555b9863ffb70f",
     "descricao": "De Naruto",
     "volume": 0,
-    "prosody": false,
+    "volume_db": -1.1,
     "model": "s2.1"
   },
   {
@@ -324,7 +324,7 @@
     "id": "2d7d220a6f44440da76a8b969318c19c",
     "descricao": "De Jujutsu Kaisen",
     "volume": 0,
-    "prosody": false,
+    "volume_db": -1.7,
     "model": "s2.1"
   },
   {
@@ -332,7 +332,7 @@
     "id": "23582b7e1db44054bb522f19c9def4c8",
     "descricao": "De Jujutsu Kaisen",
     "volume": 0,
-    "prosody": false,
+    "volume_db": 8.6,
     "model": "s2.1"
   },
   {
@@ -340,7 +340,7 @@
     "id": "713f7cec1ced4ecfb6daa6ef31ab81f0",
     "descricao": "De Jujutsu Kaisen",
     "volume": 0,
-    "prosody": false,
+    "volume_db": -6,
     "model": "s2.1"
   },
   {
@@ -348,7 +348,7 @@
     "id": "96a2c896ed7846848cdd83e484b23eb3",
     "descricao": "De Jujutsu Kaisen",
     "volume": 0,
-    "prosody": false,
+    "volume_db": 10.2,
     "model": "s2.1"
   },
   {
@@ -356,7 +356,7 @@
     "id": "3a164c7d00b2437682042ebd01755521",
     "descricao": "De Jujutsu Kaisen",
     "volume": 0,
-    "prosody": false,
+    "volume_db": 8.4,
     "model": "s2.1"
   },
   {
@@ -364,7 +364,7 @@
     "id": "24c2c79c666a4211baafc29de0cea1c6",
     "descricao": "De Jujutsu Kaisen",
     "volume": 0,
-    "prosody": false,
+    "volume_db": -0.8,
     "model": "s2.1"
   },
   {
@@ -372,7 +372,7 @@
     "id": "51f868b27c454c5fb03db8b4165ced82",
     "descricao": "De Jujutsu Kaisen",
     "volume": 0,
-    "prosody": false,
+    "volume_db": 3.9,
     "model": "s2.1"
   },
   {
@@ -380,7 +380,7 @@
     "id": "59f817d7b8b64ed19b326cecbfe7e023",
     "descricao": "De Jujutsu Kaisen",
     "volume": 0,
-    "prosody": false,
+    "volume_db": 3.4,
     "model": "s2.1"
   },
   {
@@ -388,7 +388,7 @@
     "id": "ecb37eaae11944719577bf7d3877eebd",
     "descricao": "De Demon Slayer",
     "volume": 0,
-    "prosody": false,
+    "volume_db": 5.5,
     "model": "s2.1"
   },
   {
@@ -396,7 +396,7 @@
     "id": "1c2f5d6f9c7f492f86853ba178ed11a3",
     "descricao": "De Demon Slayer",
     "volume": 0,
-    "prosody": false,
+    "volume_db": 6.9,
     "model": "s2.1"
   },
   {
@@ -404,7 +404,7 @@
     "id": "13da3b0542614c5ab9d4a067f1e5434a",
     "descricao": "De Death Note",
     "volume": 0,
-    "prosody": false,
+    "volume_db": -3.3,
     "model": "s2.1"
   },
   {
@@ -412,7 +412,7 @@
     "id": "4e8e6f7ce2b4444bacdc8b9f47922657",
     "descricao": "De Death Note",
     "volume": 15,
-    "prosody": false,
+    "volume_db": 0.6,
     "model": "s2.1"
   },
   {
@@ -420,7 +420,7 @@
     "id": "1cca564d58a64379a2445ff67a783347",
     "descricao": "De Death Note",
     "volume": 0,
-    "prosody": false,
+    "volume_db": -1.8,
     "model": "s2.1"
   },
   {
@@ -428,7 +428,7 @@
     "id": "58381c52972d4f26a764ed97cfbeab34",
     "descricao": "De Death Note",
     "volume": 0,
-    "prosody": false,
+    "volume_db": 2,
     "model": "s2.1"
   },
   {
@@ -436,7 +436,7 @@
     "id": "2bb270d0dc344007b53ae25cd00a4e85",
     "descricao": "De Blue Lock",
     "volume": 5,
-    "prosody": false,
+    "volume_db": 8.6,
     "model": "s2.1"
   },
   {
@@ -444,7 +444,7 @@
     "id": "b1909f6b79e74e1eb54a77023634a6d8",
     "descricao": "De Blue Lock",
     "volume": 0,
-    "prosody": false,
+    "volume_db": 5.2,
     "model": "s2.1"
   },
   {
@@ -452,7 +452,7 @@
     "id": "ef5844fb5fa84e07b9af0da3ae471374",
     "descricao": "De Pokémon",
     "volume": 0,
-    "prosody": false,
+    "volume_db": 6,
     "model": "s2.1"
   },
   {
@@ -460,7 +460,7 @@
     "id": "7065be6d3c1e477e994b0bd06c46c424",
     "descricao": "De Yu-Gi-Oh!",
     "volume": 10,
-    "prosody": false,
+    "volume_db": 9.7,
     "model": "s2.1"
   },
   {
@@ -468,7 +468,7 @@
     "id": "4716326424ce406f97ffdc2fd57b6d6e",
     "descricao": "De Yu-Gi-Oh!",
     "volume": 10,
-    "prosody": false,
+    "volume_db": 2.9,
     "model": "s2.1"
   },
   {
@@ -476,7 +476,7 @@
     "id": "3ca4ebe561dd4b6dbfa9b0b8830f97f6",
     "descricao": "De Seraph of the End",
     "volume": 0,
-    "prosody": false,
+    "volume_db": -3.9,
     "model": "s2.1"
   },
   {
@@ -484,7 +484,7 @@
     "id": "e656abf4f8984062be68037e60824b9a",
     "descricao": "De Jojo's",
     "volume": 0,
-    "prosody": false,
+    "volume_db": 4.6,
     "model": "s2.1"
   },
   {
@@ -492,7 +492,7 @@
     "id": "9df3e895773143b08e3f4380d3965ff1",
     "descricao": "De Jojo's",
     "volume": 5,
-    "prosody": false,
+    "volume_db": 12.7,
     "model": "s2.1"
   },
   {
@@ -500,7 +500,7 @@
     "id": "5621560b78b04b6a800fea3f80b4e523",
     "descricao": "De Darling in the Franxx",
     "volume": 10,
-    "prosody": false,
+    "volume_db": 6.8,
     "model": "s2.1"
   },
   {
@@ -508,7 +508,7 @@
     "id": "a2e2bed323bd4a3a88e9b05117a4ba73",
     "descricao": "Vocaloid",
     "volume": 0,
-    "prosody": false,
+    "volume_db": 0.8,
     "model": "s2.1"
   },
   {
@@ -516,7 +516,7 @@
     "id": "befa4b55cf55459a89c56dab73bbe8b0",
     "descricao": "Vocaloid",
     "volume": 0,
-    "prosody": false,
+    "volume_db": 0.1,
     "model": "s2.1"
   },
   {
@@ -524,7 +524,7 @@
     "id": "f326449345af4b34a7e32621317c2553",
     "descricao": "Vocaloid",
     "volume": 0,
-    "prosody": false,
+    "volume_db": -0.8,
     "model": "s2.1"
   },
   {
@@ -532,7 +532,7 @@
     "id": "65ce08eac21b46bd8c9c29ab96b6f55a",
     "descricao": "UTAU / Vocaloid",
     "volume": -5,
-    "prosody": false,
+    "volume_db": -2.4,
     "model": "s2.1"
   },
   {
@@ -540,7 +540,7 @@
     "id": "bdb4986093f8403d8dad0858c0628aa1",
     "descricao": "De Rick and Morty",
     "volume": 0,
-    "prosody": false,
+    "volume_db": -1.4,
     "model": "s2.1"
   },
   {
@@ -548,7 +548,7 @@
     "id": "9318b32b5477496a960e2958dd51c7ea",
     "descricao": "De Rick and Morty",
     "volume": 5,
-    "prosody": false,
+    "volume_db": 3.7,
     "model": "s2.1"
   },
   {
@@ -556,7 +556,7 @@
     "id": "34297b3f252348029d4f3703136d4507",
     "descricao": "De Rick and Morty",
     "volume": 0,
-    "prosody": false,
+    "volume_db": 1.7,
     "model": "s2.1"
   },
   {
@@ -564,7 +564,7 @@
     "id": "dca65ae27aea4c0ebda502d71f90a43e",
     "descricao": "De Scooby-Doo",
     "volume": 15,
-    "prosody": false,
+    "volume_db": 4.3,
     "model": "s2.1"
   },
   {
@@ -572,7 +572,7 @@
     "id": "433ef9237879464fb8a14635e5ccf905",
     "descricao": "De Scooby-Doo",
     "volume": 25,
-    "prosody": false,
+    "volume_db": 3.5,
     "model": "s2.1"
   },
   {
@@ -580,7 +580,7 @@
     "id": "ccfee7542e51426980391b9c6b40a220",
     "descricao": "De Scooby-Doo",
     "volume": 15,
-    "prosody": false,
+    "volume_db": 9.3,
     "model": "s2.1"
   },
   {
@@ -588,7 +588,7 @@
     "id": "a46fcc665b474d8cbc03d899b14147bd",
     "descricao": "De Scooby-Doo",
     "volume": 0,
-    "prosody": false,
+    "volume_db": 9.8,
     "model": "s2.1"
   },
   {
@@ -596,7 +596,7 @@
     "id": "56e5d3254c474a989317ebfdbd2d9fac",
     "descricao": "De Looney Tunes",
     "volume": 0,
-    "prosody": false,
+    "volume_db": 0.7,
     "model": "s2.1"
   },
   {
@@ -604,7 +604,7 @@
     "id": "cdcd7feec6014725902e06f6335a548f",
     "descricao": "De Looney Tunes",
     "volume": 0,
-    "prosody": false,
+    "volume_db": 1.5,
     "model": "s2.1"
   },
   {
@@ -612,7 +612,7 @@
     "id": "bc64f4ca7f864afb88453e2f038d6382",
     "descricao": "De Looney Tunes",
     "volume": 0,
-    "prosody": false,
+    "volume_db": -3.3,
     "model": "s2.1"
   },
   {
@@ -620,7 +620,7 @@
     "id": "359bd63839734c4e97d41f4b91e520ea",
     "descricao": "De Looney Tunes",
     "volume": 0,
-    "prosody": false,
+    "volume_db": -3.7,
     "model": "s2.1"
   },
   {
@@ -628,7 +628,7 @@
     "id": "be1847570ec04056bbc618d66496fda4",
     "descricao": "De Os Simpsons",
     "volume": 15,
-    "prosody": false,
+    "volume_db": 6.6,
     "model": "s2.1"
   },
   {
@@ -636,7 +636,7 @@
     "id": "3064bbcd3fbe4f34afd4291d24f93235",
     "descricao": "De Os Simpsons",
     "volume": 20,
-    "prosody": false,
+    "volume_db": 7.2,
     "model": "s2.1"
   },
   {
@@ -644,7 +644,7 @@
     "id": "6a88fe5df52d49d3a063241edc9f32b9",
     "descricao": "De Family Guy",
     "volume": 20,
-    "prosody": false,
+    "volume_db": 0.5,
     "model": "s2.1"
   },
   {
@@ -652,7 +652,7 @@
     "id": "41ee86659d5d4c50a54950ff66d13b36",
     "descricao": "De South Park",
     "volume": 35,
-    "prosody": false,
+    "volume_db": 4.9,
     "model": "s2.1"
   },
   {
@@ -660,7 +660,7 @@
     "id": "3351971c57f64d14ada2628fdc770112",
     "descricao": "De My Little Pony",
     "volume": 0,
-    "prosody": false,
+    "volume_db": -3.4,
     "model": "s2.1"
   },
   {
@@ -668,7 +668,7 @@
     "id": "df0b34b3773b4d0ca02c3583074e3807",
     "descricao": "De My Little Pony",
     "volume": 0,
-    "prosody": false,
+    "volume_db": -2.5,
     "model": "s2.1"
   },
   {
@@ -676,7 +676,7 @@
     "id": "1f7c937ef3534107aea722e20934ca47",
     "descricao": "De My Little Pony",
     "volume": 0,
-    "prosody": false,
+    "volume_db": -1.6,
     "model": "s2.1"
   },
   {
@@ -684,7 +684,7 @@
     "id": "16b5627505324cae82edc5d02311564a",
     "descricao": "De My Little Pony",
     "volume": 0,
-    "prosody": false,
+    "volume_db": -1.5,
     "model": "s2.1"
   },
   {
@@ -692,7 +692,7 @@
     "id": "b7105f831b9644f28b0a92e004d9fd94",
     "descricao": "De My Little Pony",
     "volume": 0,
-    "prosody": false,
+    "volume_db": -3.5,
     "model": "s2.1"
   },
   {
@@ -700,7 +700,7 @@
     "id": "113e63bd38eb43d2a6ea06af048fb2ab",
     "descricao": "Da Disney",
     "volume": 35,
-    "prosody": false,
+    "volume_db": 14.1,
     "model": "s2.1"
   },
   {
@@ -708,7 +708,7 @@
     "id": "214ce39f5b6b4cd08dc134b2fa359ebb",
     "descricao": "De Coragem, o Cão Covarde",
     "volume": 25,
-    "prosody": false,
+    "volume_db": 11.1,
     "model": "s2.1"
   },
   {
@@ -716,7 +716,7 @@
     "id": "590257092d464651a5e69ed20ffc2bc9",
     "descricao": "De O Incrível Mundo Gumball",
     "volume": 0,
-    "prosody": false,
+    "volume_db": 6.5,
     "model": "s2.1"
   },
   {
@@ -724,7 +724,7 @@
     "id": "0f8ff557a0f04d8b86fcb8a9212a86dc",
     "descricao": "De Carros",
     "volume": 25,
-    "prosody": false,
+    "volume_db": 7.8,
     "model": "s2.1"
   },
   {
@@ -732,7 +732,7 @@
     "id": "3d12f7ea5f8a44fa89cf8d644a2bf46a",
     "descricao": "De Toy Story",
     "volume": 90,
-    "prosody": false,
+    "volume_db": 13.8,
     "model": "s2.1"
   },
   {
@@ -740,7 +740,7 @@
     "id": "cfd8b26a1be648b89c65fe060d85fda7",
     "descricao": "De Madagascar",
     "volume": 0,
-    "prosody": false,
+    "volume_db": -0.9,
     "model": "s2.1"
   },
   {
@@ -748,7 +748,7 @@
     "id": "b7526c8f9c5740cc9c9cfd2b73f0243b",
     "descricao": "De A Era do Gelo",
     "volume": 35,
-    "prosody": false,
+    "volume_db": 3,
     "model": "s2.1"
   },
   {
@@ -756,7 +756,7 @@
     "id": "97c9af2420154aa4a08d4eff7424b5c0",
     "descricao": "De Alvin e os Esquilos",
     "volume": 40,
-    "prosody": false,
+    "volume_db": 16.3,
     "model": "s2.1"
   },
   {
@@ -764,7 +764,7 @@
     "id": "936714d6f99d4cacbc8cc1d2225a2da4",
     "descricao": "De Alvin e os Esquilos",
     "volume": 0,
-    "prosody": false,
+    "volume_db": 0.5,
     "model": "s2.1"
   },
   {
@@ -772,7 +772,7 @@
     "id": "4cad4fb6e32843d9808175db9fba23f8",
     "descricao": "De Dora a Aventureira",
     "volume": 0,
-    "prosody": false,
+    "volume_db": 7.1,
     "model": "s2.1"
   },
   {
@@ -780,7 +780,7 @@
     "id": "3c3cb1c28d0c49b4bd9536673debd5a2",
     "descricao": "De Ben 10",
     "volume": 0,
-    "prosody": false,
+    "volume_db": -1.9,
     "model": "s2.1"
   },
   {
@@ -788,7 +788,7 @@
     "id": "d23feddf3ac24550b05baff5a5cb31e8",
     "descricao": "De Irmão do Jorel",
     "volume": 0,
-    "prosody": false,
+    "volume_db": -5.3,
     "model": "s2.1"
   },
   {
@@ -796,7 +796,7 @@
     "id": "4305c58915854b59aa041c0f4c38afd9",
     "descricao": "De Turma da Mônica",
     "volume": 30,
-    "prosody": false,
+    "volume_db": 1.9,
     "model": "s2.1",
     "rules": {
       "enabled": true,
@@ -810,7 +810,7 @@
     "id": "4ad6d04ec39d4971b0153e876263fa45",
     "descricao": "De Super Mario Bros. O Filme",
     "volume": 30,
-    "prosody": false,
+    "volume_db": 11.7,
     "model": "s2.1",
     "rules": {
       "enabled": true,
@@ -824,7 +824,7 @@
     "id": "e3d16e778fe3432a8f16299ef7f3b298",
     "descricao": "Melhor em inglês",
     "volume": -60,
-    "prosody": false,
+    "volume_db": -4.8,
     "model": "s2.1"
   },
   {
@@ -832,7 +832,7 @@
     "id": "e632a33e32b442afb45d52d112d5290f",
     "descricao": "Melhor em inglês",
     "volume": 0,
-    "prosody": false,
+    "volume_db": -4.7,
     "model": "s2.1"
   },
   {
@@ -840,7 +840,7 @@
     "id": "67e2bd8effb54ab181debf02cd09aaee",
     "descricao": "Melhor em inglês",
     "volume": 10,
-    "prosody": false,
+    "volume_db": 9.1,
     "model": "s2.1"
   },
   {
@@ -848,7 +848,7 @@
     "id": "28c9b4bd70ee4456977c6c73d1f4be5b",
     "descricao": "De Resident Evil",
     "volume": 10,
-    "prosody": false,
+    "volume_db": 0.8,
     "model": "s2.1"
   },
   {
@@ -856,7 +856,7 @@
     "id": "6e7a90796a1347cd928b596fb5d57681",
     "descricao": "De Resident Evil",
     "volume": 0,
-    "prosody": false,
+    "volume_db": 5.2,
     "model": "s2.1"
   },
   {
@@ -864,7 +864,7 @@
     "id": "2e7633e6dcdc40238d172e55e231b73b",
     "descricao": "De Resident Evil",
     "volume": 0,
-    "prosody": false,
+    "volume_db": -0.2,
     "model": "s2.1"
   },
   {
@@ -872,7 +872,7 @@
     "id": "dcecf6c6580a4e3099e45486677df843",
     "descricao": "De Resident Evil",
     "volume": 0,
-    "prosody": false,
+    "volume_db": -0.1,
     "model": "s2.1"
   },
   {
@@ -880,7 +880,7 @@
     "id": "d0685ee51451496f8bdb1ffb533bb7b4",
     "descricao": "De Resident Evil",
     "volume": 0,
-    "prosody": false,
+    "volume_db": 0.7,
     "model": "s2.1"
   },
   {
@@ -888,7 +888,7 @@
     "id": "fe39d25ddca544eea68ac000575b656e",
     "descricao": "De God of War",
     "volume": 0,
-    "prosody": false,
+    "volume_db": 11.8,
     "model": "s2.1"
   },
   {
@@ -896,7 +896,7 @@
     "id": "b88c9c6d02164a57a221c118cb85c244",
     "descricao": "De God of War",
     "volume": 0,
-    "prosody": false,
+    "volume_db": 3.9,
     "model": "s2.1"
   },
   {
@@ -904,7 +904,7 @@
     "id": "8a41f627200d4daf854c728310cd4b43",
     "descricao": "De League of Legends",
     "volume": 0,
-    "prosody": false,
+    "volume_db": -3.4,
     "model": "s2.1"
   },
   {
@@ -912,7 +912,7 @@
     "id": "ed581633588444438697ff852a8b812e",
     "descricao": "De League of Legends",
     "volume": 0,
-    "prosody": false,
+    "volume_db": -1,
     "model": "s2.1"
   },
   {
@@ -920,7 +920,7 @@
     "id": "626c495445e545a7a7c7be1d12d25c2d",
     "descricao": "De League of Legends",
     "volume": 0,
-    "prosody": false,
+    "volume_db": 2,
     "model": "s2.1"
   },
   {
@@ -928,7 +928,7 @@
     "id": "73af1c6b921244eaad53679c204344fd",
     "descricao": "De League of Legends",
     "volume": 0,
-    "prosody": false,
+    "volume_db": 0,
     "model": "s2.1"
   },
   {
@@ -936,7 +936,7 @@
     "id": "020ae7c097e644878745ae909ffaad15",
     "descricao": "De Sonic",
     "volume": 20,
-    "prosody": false,
+    "volume_db": 5.4,
     "model": "s2.1"
   },
   {
@@ -944,7 +944,7 @@
     "id": "23e8605e2cd74496afcc4a2c2ff03b9b",
     "descricao": "De Sonic",
     "volume": 0,
-    "prosody": false,
+    "volume_db": 0,
     "model": "s2.1"
   },
   {
@@ -952,7 +952,7 @@
     "id": "d87fbdf889d14f9e94922945fb0a9a62",
     "descricao": "De The Witcher",
     "volume": 25,
-    "prosody": false,
+    "volume_db": 9.3,
     "model": "s2.1"
   },
   {
@@ -960,7 +960,7 @@
     "id": "d13f84b987ad4f22b56d2b47f4eb838e",
     "descricao": "Melhor com palavras únicas",
     "volume": -5,
-    "prosody": false,
+    "volume_db": -2.5,
     "model": "s2.1"
   },
   {
@@ -968,7 +968,7 @@
     "id": "ea3bf7f7c7af4b59be4715013e1c4428",
     "descricao": "De MiSide",
     "volume": 10,
-    "prosody": false,
+    "volume_db": 4.8,
     "model": "s2.1"
   },
   {
@@ -976,7 +976,7 @@
     "id": "7c29d3e923b44be1b3de8f40581819ef",
     "descricao": "De Homem-Aranha",
     "volume": 55,
-    "prosody": false,
+    "volume_db": 18.8,
     "model": "s2.1"
   },
   {
@@ -984,7 +984,7 @@
     "id": "e8f56d284e334c11a1eb442b7ee0cc8b",
     "descricao": "De Homem-Aranha",
     "volume": 10,
-    "prosody": false,
+    "volume_db": 4.1,
     "model": "s2.1"
   },
   {
@@ -992,7 +992,7 @@
     "id": "37b9fb2bdfc64bd5890a276df53305cc",
     "descricao": "De Deadpool",
     "volume": 0,
-    "prosody": false,
+    "volume_db": 3.9,
     "model": "s2.1"
   },
   {
@@ -1000,7 +1000,7 @@
     "id": "fade11b01b5a4e43bb70e618c3e28662",
     "descricao": "Da DC Comics",
     "volume": 25,
-    "prosody": false,
+    "volume_db": 2.3,
     "model": "s2.1"
   },
   {
@@ -1008,7 +1008,7 @@
     "id": "6c39429a74cb47e1b45f70023f7abf06",
     "descricao": "De The Boys",
     "volume": 50,
-    "prosody": false,
+    "volume_db": 4.6,
     "model": "s2.1"
   },
   {
@@ -1016,7 +1016,7 @@
     "id": "82037facb8304a0784d7fdd5e947ceb0",
     "descricao": "De The Boys",
     "volume": 0,
-    "prosody": false,
+    "volume_db": -1,
     "model": "s2.1"
   },
   {
@@ -1024,7 +1024,7 @@
     "id": "937d6d390f1c4d819fc68455a5ee0609",
     "descricao": "De Breaking Bad",
     "volume": 5,
-    "prosody": false,
+    "volume_db": 5.6,
     "model": "s2.1"
   },
   {
@@ -1032,7 +1032,7 @@
     "id": "7a7e8f0d7b7b4e45847ef3347c2dcebc",
     "descricao": "De Dr. House",
     "volume": 0,
-    "prosody": false,
+    "volume_db": -2.9,
     "model": "s2.1"
   },
   {
@@ -1040,7 +1040,7 @@
     "id": "1f7d1a6f54dd4e46961146ba5881b475",
     "descricao": "De Peaky Blinders",
     "volume": 35,
-    "prosody": false,
+    "volume_db": 13.5,
     "model": "s2.1"
   },
   {
@@ -1048,7 +1048,7 @@
     "id": "cf5bc270f5e54a759d7d496e07874cb8",
     "descricao": "De Sobrenatural",
     "volume": 20,
-    "prosody": false,
+    "volume_db": 9.8,
     "model": "s2.1"
   },
   {
@@ -1056,7 +1056,7 @@
     "id": "58cba51bbf174ada85e97b2fa2bc58e5",
     "descricao": "De Sobrenatural",
     "volume": 0,
-    "prosody": false,
+    "volume_db": 6.6,
     "model": "s2.1"
   },
   {
@@ -1064,7 +1064,7 @@
     "id": "102bccca7dc64b6b8f8494c199c5d153",
     "descricao": "De Tropa de Elite",
     "volume": 10,
-    "prosody": false,
+    "volume_db": 4.9,
     "model": "s2.1"
   },
   {
@@ -1072,7 +1072,7 @@
     "id": "e8d514263b0e46bcba8efeec1b0b25fc",
     "descricao": "De O Senhor dos Anéis",
     "volume": 15,
-    "prosody": false,
+    "volume_db": 6.1,
     "model": "s2.1"
   },
   {
@@ -1080,7 +1080,7 @@
     "id": "b18baf86ca274952ae64e3dc53f70698",
     "descricao": "De Shrek",
     "volume": 0,
-    "prosody": false,
+    "volume_db": 4.9,
     "model": "s2.1"
   },
   {
@@ -1088,7 +1088,7 @@
     "id": "af24c9188cfd4db3bd4102b7774c7e14",
     "descricao": "De Shrek",
     "volume": 0,
-    "prosody": false,
+    "volume_db": -5.3,
     "model": "s2.1"
   },
   {
@@ -1096,7 +1096,7 @@
     "id": "03e6eaa7aeb149a1a8d13c166a5d947e",
     "descricao": "De Harry Potter",
     "volume": 30,
-    "prosody": false,
+    "volume_db": 11.1,
     "model": "s2.1"
   },
   {
@@ -1104,7 +1104,7 @@
     "id": "09f434f3a5e54e1b9edec38bf056cd27",
     "descricao": "De Harry Potter",
     "volume": 0,
-    "prosody": false,
+    "volume_db": 3.1,
     "model": "s2.1"
   },
   {
@@ -1112,7 +1112,7 @@
     "id": "6666f8a82660455cb125eb8502d5519d",
     "descricao": "De Harry Potter",
     "volume": 15,
-    "prosody": false,
+    "volume_db": 12.2,
     "model": "s2.1"
   },
   {
@@ -1120,7 +1120,7 @@
     "id": "35188e2b0b5f45669cca2193a7ad06d6",
     "descricao": "De Eu sou a Lenda",
     "volume": 40,
-    "prosody": false,
+    "volume_db": 7.4,
     "model": "s2.1"
   },
   {
@@ -1128,7 +1128,7 @@
     "id": "070c9abfadc545d7b33f5004f72b0c56",
     "descricao": "De Todo mundo em Panico",
     "volume": 0,
-    "prosody": false,
+    "volume_db": 2.8,
     "model": "s2.1"
   },
   {
@@ -1136,7 +1136,7 @@
     "id": "9c1dfe95a80a4de39897730d8343d714",
     "descricao": "De Zelda (inglês)",
     "volume": 15,
-    "prosody": false,
+    "volume_db": -5.3,
     "model": "s2.1"
   },
   {
@@ -1144,7 +1144,7 @@
     "id": "0b12d715e4c741399594fccb12d4bbe2",
     "descricao": "Narrador",
     "volume": 0,
-    "prosody": false,
+    "volume_db": 6.9,
     "model": "s2.1"
   },
   {
@@ -1152,7 +1152,7 @@
     "id": "85ecdf7683d64d0884d818971dbfddb4",
     "descricao": "Narrador",
     "volume": 0,
-    "prosody": false,
+    "volume_db": 4,
     "model": "s2.1"
   },
   {
@@ -1160,7 +1160,7 @@
     "id": "0ba1afd27db44eb2b4cb27fd331b93aa",
     "descricao": "Narrador",
     "volume": 10,
-    "prosody": false,
+    "volume_db": 4.9,
     "model": "s2.1"
   },
   {
@@ -1168,7 +1168,7 @@
     "id": "4d72497e3ceb4c75a7c5563900975afd",
     "descricao": "Narrador",
     "volume": 5,
-    "prosody": false,
+    "volume_db": 9,
     "model": "s2.1"
   },
   {
@@ -1176,7 +1176,7 @@
     "id": "f105557f5588463993a92c2dab364544",
     "descricao": "Narrador",
     "volume": -5,
-    "prosody": false,
+    "volume_db": -1.1,
     "model": "s2.1"
   },
   {
@@ -1184,7 +1184,7 @@
     "id": "95e01d953caa4e6498d51635808c0da9",
     "descricao": "Narrador",
     "volume": -50,
-    "prosody": false,
+    "volume_db": -4.5,
     "model": "s2.1"
   },
   {
@@ -1192,7 +1192,7 @@
     "id": "b59c8403f2354d46ba0003589b947316",
     "descricao": "Narrador",
     "volume": 0,
-    "prosody": false,
+    "volume_db": 0.2,
     "model": "s2.1"
   },
   {
@@ -1200,7 +1200,7 @@
     "id": "04736e4d6a644abab81e601a7d2ae4b9",
     "descricao": "Narrador",
     "volume": 0,
-    "prosody": false,
+    "volume_db": 2.5,
     "model": "s2.1"
   },
   {
@@ -1208,7 +1208,7 @@
     "id": "ea05dafdf78c4834a8b94a3dcb763843",
     "descricao": "Narrador",
     "volume": 0,
-    "prosody": false,
+    "volume_db": 2,
     "model": "s2.1"
   },
   {
@@ -1216,7 +1216,7 @@
     "id": "4d6c859e0cba41559262db895f5526fd",
     "descricao": "Apresentador de TV",
     "volume": 0,
-    "prosody": false,
+    "volume_db": 3.2,
     "model": "s2.1"
   },
   {
@@ -1224,7 +1224,7 @@
     "id": "75aac43d2b92495db1693ef26d1a1f1e",
     "descricao": "Apresentador de TV",
     "volume": 0,
-    "prosody": false,
+    "volume_db": 6.4,
     "model": "s2.1"
   },
   {
@@ -1232,7 +1232,7 @@
     "id": "728eace9bf9744ad9392866a1bcf6797",
     "descricao": "Apresentador de TV",
     "volume": 0,
-    "prosody": false,
+    "volume_db": 7.1,
     "model": "s2.1"
   },
   {
@@ -1240,7 +1240,7 @@
     "id": "114f861566fd4647bea2a424cfaab2b7",
     "descricao": "Apresentador de TV",
     "volume": 0,
-    "prosody": false,
+    "volume_db": -3.4,
     "model": "s2.1"
   },
   {
@@ -1248,7 +1248,7 @@
     "id": "2b37a7d6807345e4a2242408fc8bbfa2",
     "descricao": "Apresentador de TV",
     "volume": 0,
-    "prosody": false,
+    "volume_db": 0.2,
     "model": "s2.1"
   },
   {
@@ -1256,7 +1256,7 @@
     "id": "01e164e5bebc4adbbd5ea6168ea188fb",
     "descricao": "Emissora de TV",
     "volume": 0,
-    "prosody": false,
+    "volume_db": 7.5,
     "model": "s2.1"
   },
   {
@@ -1264,7 +1264,7 @@
     "id": "7fe10a00249247aabb495bae57ac80e1",
     "descricao": "Narrador esportivo",
     "volume": 0,
-    "prosody": false,
+    "volume_db": 2.4,
     "model": "s2.1"
   },
   {
@@ -1272,7 +1272,7 @@
     "id": "f996e8f8f2f24f1282e134802e4602c7",
     "descricao": "Comentarista esportivo",
     "volume": 0,
-    "prosody": false,
+    "volume_db": -1.9,
     "model": "s2.1"
   },
   {
@@ -1280,7 +1280,7 @@
     "id": "7d172aacf0154382a7cf02f6a540878d",
     "descricao": "Jornalista",
     "volume": 0,
-    "prosody": false,
+    "volume_db": 5.9,
     "model": "s2.1"
   },
   {
@@ -1288,7 +1288,7 @@
     "id": "7f17748d77314050a6751a033d859b81",
     "descricao": "Vinheta de TV",
     "volume": 0,
-    "prosody": false,
+    "volume_db": 0.7,
     "model": "s2.1"
   },
   {
@@ -1296,7 +1296,7 @@
     "id": "a4ac1426e4a749839c86853ad613eebe",
     "descricao": "Político",
     "volume": 10,
-    "prosody": false,
+    "volume_db": 9.7,
     "model": "s2.1"
   },
   {
@@ -1304,7 +1304,7 @@
     "id": "ed7de8309b7f4643932df8f4b56ac988",
     "descricao": "Político",
     "volume": 0,
-    "prosody": false,
+    "volume_db": 5.8,
     "model": "s2.1"
   },
   {
@@ -1312,7 +1312,7 @@
     "id": "ba23a5c7ba41404188f937d78a4b159a",
     "descricao": "Político",
     "volume": 0,
-    "prosody": false,
+    "volume_db": -2.2,
     "model": "s2.1"
   },
   {
@@ -1320,7 +1320,7 @@
     "id": "3ac673c5ea474038bed1b11f6dc95974",
     "descricao": "Político",
     "volume": -5,
-    "prosody": false,
+    "volume_db": 3.2,
     "model": "s2.1"
   },
   {
@@ -1328,7 +1328,7 @@
     "id": "f2e67dd39144401f849f921e1cdb6e51",
     "descricao": "Político",
     "volume": 0,
-    "prosody": false,
+    "volume_db": 5.3,
     "model": "s2.1"
   },
   {
@@ -1336,7 +1336,7 @@
     "id": "d59d1a4c50d642b388c2a083f8b2a2d7",
     "descricao": "Cantor",
     "volume": 20,
-    "prosody": false,
+    "volume_db": 1.2,
     "model": "s2.1"
   },
   {
@@ -1344,7 +1344,7 @@
     "id": "af1d2052ea8d441a972ca51a5bf547e4",
     "descricao": "Cantor",
     "volume": 20,
-    "prosody": false,
+    "volume_db": 12.3,
     "model": "s2.1"
   },
   {
@@ -1352,7 +1352,7 @@
     "id": "363fdb8fec3241dd9f8268f25f4f382d",
     "descricao": "Cantor",
     "volume": 25,
-    "prosody": false,
+    "volume_db": -1.4,
     "model": "s2.1"
   },
   {
@@ -1360,7 +1360,7 @@
     "id": "5c8f55c6d56f469f929d81b569eeb127",
     "descricao": "Cantor",
     "volume": 5,
-    "prosody": false,
+    "volume_db": 12.2,
     "model": "s2.1"
   },
   {
@@ -1368,7 +1368,7 @@
     "id": "19a49ec051614f8e93db863f5cd17edf",
     "descricao": "Rapper",
     "volume": 10,
-    "prosody": false,
+    "volume_db": 1.7,
     "model": "s2.1"
   },
   {
@@ -1376,7 +1376,7 @@
     "id": "2bd0cd1a49474aeab129894f4512e8a6",
     "descricao": "Jogador de futebol",
     "volume": 20,
-    "prosody": false,
+    "volume_db": 4.5,
     "model": "s2.1"
   },
   {
@@ -1384,7 +1384,7 @@
     "id": "f800d4c9e73b4dbd849be082315629c4",
     "descricao": "Jogador de futebol",
     "volume": 0,
-    "prosody": false,
+    "volume_db": -1.7,
     "model": "s2.1"
   },
   {
@@ -1392,7 +1392,7 @@
     "id": "07686262fde04028a3a5c3a0c6e7c611",
     "descricao": "Filósofo",
     "volume": 45,
-    "prosody": false,
+    "volume_db": 8.5,
     "model": "s2.1"
   },
   {
@@ -1400,7 +1400,7 @@
     "id": "6e4ca3680611414a97ebf4b9e312c211",
     "descricao": "Filósofo",
     "volume": 30,
-    "prosody": false,
+    "volume_db": 5.3,
     "model": "s2.1"
   },
   {
@@ -1408,7 +1408,7 @@
     "id": "0ba34a9c6d794a73b8ec8f5b53829659",
     "descricao": "Divulgador científico",
     "volume": 5,
-    "prosody": false,
+    "volume_db": 10.8,
     "model": "s2.1"
   },
   {
@@ -1416,7 +1416,7 @@
     "id": "0889ee96fd82421b8ad9e126c4d73312",
     "descricao": "Manual do Mundo",
     "volume": 0,
-    "prosody": false,
+    "volume_db": 0.3,
     "model": "s2.1"
   },
   {
@@ -1424,7 +1424,7 @@
     "id": "ac1ad6257d8b4df08508f9ce24b39758",
     "descricao": "Streamer",
     "volume": -5,
-    "prosody": false,
+    "volume_db": -1.7,
     "model": "s2.1"
   },
   {
@@ -1432,7 +1432,7 @@
     "id": "1098ba8022ff4127a89e5d2116db2adb",
     "descricao": "Streamer",
     "volume": -15,
-    "prosody": false,
+    "volume_db": 4.5,
     "model": "s2.1"
   },
   {
@@ -1440,7 +1440,7 @@
     "id": "4caa3bfc069a4511a65ac6310a33e661",
     "descricao": "Youtuber",
     "volume": 0,
-    "prosody": false,
+    "volume_db": 0.2,
     "model": "s2.1"
   },
   {
@@ -1448,7 +1448,7 @@
     "id": "bc0b6d0159c744efb2cf5a363ef9f783",
     "descricao": "Youtuber",
     "volume": 10,
-    "prosody": false,
+    "volume_db": -4.3,
     "model": "s2.1"
   },
   {
@@ -1456,7 +1456,7 @@
     "id": "ad8a967fb59943ce928205d0032f1ec8",
     "descricao": "Youtuber",
     "volume": 0,
-    "prosody": false,
+    "volume_db": 1,
     "model": "s2.1"
   },
   {
@@ -1464,7 +1464,7 @@
     "id": "d719b549de9940eabf541769a1ce292e",
     "descricao": "Youtuber",
     "volume": 0,
-    "prosody": false,
+    "volume_db": 1.4,
     "model": "s2.1"
   },
   {
@@ -1472,7 +1472,7 @@
     "id": "f7a46141196545c9aa33ce8dca7b92ad",
     "descricao": "Youtuber",
     "volume": 0,
-    "prosody": false,
+    "volume_db": 2.1,
     "model": "s2.1"
   },
   {
@@ -1480,7 +1480,7 @@
     "id": "de2855655ce04bd18bff29e6915410ad",
     "descricao": "Youtuber",
     "volume": 0,
-    "prosody": false,
+    "volume_db": 4.4,
     "model": "s2.1"
   },
   {
@@ -1488,7 +1488,7 @@
     "id": "1dc21c22fef24f9abc4e07d2c56c6190",
     "descricao": "Youtuber",
     "volume": -20,
-    "prosody": false,
+    "volume_db": -0.7,
     "model": "s2.1"
   },
   {
@@ -1496,7 +1496,7 @@
     "id": "bae3f4960a0441c7a47b90bc1fac6cf7",
     "descricao": "Youtuber",
     "volume": 0,
-    "prosody": false,
+    "volume_db": 0.2,
     "model": "s2.1"
   },
   {
@@ -1504,7 +1504,7 @@
     "id": "85580769055e4bb4a1e59e12faebe0aa",
     "descricao": "Youtuber",
     "volume": -20,
-    "prosody": false,
+    "volume_db": -6.9,
     "model": "s2.1"
   },
   {
@@ -1512,7 +1512,7 @@
     "id": "9a98c1e05381497da674a47015f6daed",
     "descricao": "Youtuber",
     "volume": 0,
-    "prosody": false,
+    "volume_db": -4.2,
     "model": "s2.1"
   },
   {
@@ -1520,7 +1520,7 @@
     "id": "62e0662807c94e6cb505033c5a7c9a9b",
     "descricao": "Meme da internet",
     "volume": -5,
-    "prosody": false,
+    "volume_db": 0.5,
     "model": "s2.1"
   },
   {
@@ -1528,7 +1528,7 @@
     "id": "ac2c4547fcc5421bbfb1ae8bee61cdba",
     "descricao": "Meme da internet",
     "volume": 0,
-    "prosody": false,
+    "volume_db": -1.7,
     "model": "s2.1"
   },
   {
@@ -1536,7 +1536,7 @@
     "id": "75b23bb50c5e4c95b4718844244f102f",
     "descricao": "Meme da internet",
     "volume": 0,
-    "prosody": false,
+    "volume_db": 3.5,
     "model": "s2.1"
   },
   {
@@ -1544,7 +1544,7 @@
     "id": "73a52b2201ae48cf805cb4e7fbfedf2b",
     "descricao": "Humorista",
     "volume": 0,
-    "prosody": false,
+    "volume_db": 3.6,
     "model": "s2.1"
   },
   {
@@ -1552,7 +1552,7 @@
     "id": "4636a1c0def9459da61b403145d7ec98",
     "descricao": "Humorista",
     "volume": 0,
-    "prosody": false,
+    "volume_db": -3.5,
     "model": "s2.1"
   },
   {
@@ -1560,7 +1560,7 @@
     "id": "25e0e359fef14285bec5d780be39ac47",
     "descricao": "De Eu, a Patroa e as Crianças",
     "volume": 10,
-    "prosody": false,
+    "volume_db": -4.3,
     "model": "s2.1"
   },
   {
@@ -1568,7 +1568,7 @@
     "id": "51f030d637c4492fbd0366a7a06fc342",
     "descricao": "Especial de Natal",
     "volume": 30,
-    "prosody": false,
+    "volume_db": -2.8,
     "model": "s2.1",
     "rules": {
       "enabled": true,
@@ -1582,7 +1582,7 @@
     "id": "5661bf8cb97740fcb10d2f756abf7779",
     "descricao": "Voz feminina",
     "volume": 40,
-    "prosody": false,
+    "volume_db": 9.4,
     "model": "s2.1"
   },
   {
@@ -1590,7 +1590,7 @@
     "id": "7344de0f70a84483975a5163f2a21837",
     "descricao": "Voz do TikTok",
     "volume": 10,
-    "prosody": false,
+    "volume_db": 10,
     "model": "s2.1"
   },
   {
@@ -1598,7 +1598,7 @@
     "id": "b953a0d114fc4aa2b67c3e29cb8a08fc",
     "descricao": "Meme das lives",
     "volume": 0,
-    "prosody": false,
+    "volume_db": -3.6,
     "model": "s2.1",
     "rules": {
       "enabled": true,
@@ -1612,7 +1612,7 @@
     "id": "eae7e2662d7f40799d9c7c4ef9403d3a",
     "descricao": "Meme das lives",
     "volume": 0,
-    "prosody": false,
+    "volume_db": -1.2,
     "model": "s2.1",
     "rules": {
       "enabled": true,
@@ -1626,7 +1626,7 @@
     "id": "236168196afd44efa6150104caafb1a1",
     "descricao": "Meme das lives",
     "volume": 30,
-    "prosody": false,
+    "volume_db": -0.5,
     "model": "s2.1",
     "rules": {
       "enabled": true,
@@ -1640,7 +1640,7 @@
     "id": "fa30453cbd8148f99683d00d70d1d267",
     "descricao": "Meme das lives",
     "volume": 30,
-    "prosody": false,
+    "volume_db": 3.9,
     "model": "s2.1",
     "rules": {
       "enabled": true,
@@ -1654,7 +1654,7 @@
     "id": "c0eeebf17b3d460daa060af9b5eb07b6",
     "descricao": "Meme das lives",
     "volume": 30,
-    "prosody": false,
+    "volume_db": -2.6,
     "model": "s2.1",
     "rules": {
       "enabled": true,
@@ -1668,7 +1668,7 @@
     "id": "aee2c2ec1d0548288ae966b3e3d49ae4",
     "descricao": "Meme das lives",
     "volume": 30,
-    "prosody": false,
+    "volume_db": -5.8,
     "model": "s2.1",
     "rules": {
       "enabled": true,
@@ -1682,7 +1682,7 @@
     "id": "223b5420ddfd4e798131a05cdc3a4326",
     "descricao": "Meme das lives",
     "volume": 30,
-    "prosody": false,
+    "volume_db": -2.2,
     "model": "s2.1",
     "rules": {
       "enabled": true,
@@ -1696,7 +1696,7 @@
     "id": "cc42901b713a4f7fb86884a7beada0bb",
     "descricao": "Meme das lives",
     "volume": 30,
-    "prosody": false,
+    "volume_db": -4,
     "model": "s2.1",
     "rules": {
       "enabled": true,
@@ -1710,7 +1710,7 @@
     "id": "c821847cbbf843e18d0c4f862c9f1f11",
     "descricao": "Meme das lives",
     "volume": 30,
-    "prosody": false,
+    "volume_db": -2.3,
     "model": "s2.1",
     "rules": {
       "enabled": true,
@@ -1724,7 +1724,7 @@
     "id": "582e5b6676814fad86480249e72e3f49",
     "descricao": "Meme das lives",
     "volume": 30,
-    "prosody": false,
+    "volume_db": 2.1,
     "model": "s2.1",
     "rules": {
       "enabled": true,
