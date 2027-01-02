@@ -1,12 +1,14 @@
 {
-  "version": "4.1.9",
+  "version": "4.2.0",
   "url": "https://viniciustixu.github.io/TTS_Muito_Foda/home",
-  "download": "https://viniciustixu.github.io/TTS_Muito_Foda/TTS_v4.1.9.zip",
-  "sha256": "881a6b906e1b645ae0b33e13980fe3d4948b8ddaa0af027e4c08aea95d146500",
-  "size": 38910973,
+  "download": "https://viniciustixu.github.io/TTS_Muito_Foda/TTS_v4.2.0.zip",
+  "sha256": "61c7073bf56eeac309fa094b0797d9e3e9efb075ad433463a1c97c80b9917903",
+  "size": 38936564,
   "notes": [
-    "Janela não fica mais espremida em PCs com o texto do Windows aumentado",
-    "Em telas pequenas, a janela se ajusta pra caber"
+    "Voz Thalita removida (se tornou paga). As vozes Edge agora são Francisca e Antonio",
+    "Aviso em áudio quando o Edge não retorna nenhum áudio depois de todas as tentativas",
+    "Mensagens retidas e depois aprovadas por um moderador agora são lidas",
+    "Corrigida a janela espremida em PCs com o texto do Windows aumentado"
   ],
   "mandatory": false
 }
