@@ -1,12 +1,12 @@
 {
-  "version": "4.1.7",
+  "version": "4.1.8",
   "url": "https://viniciustixu.github.io/TTS_Muito_Foda/home",
-  "download": "https://viniciustixu.github.io/TTS_Muito_Foda/TTS_v4.1.7.zip",
-  "sha256": "ffabc8c56a884159b0984dbaa93f5d2705e751f842bf2af4706cb2814eff6518",
-  "size": 38911283,
+  "download": "https://viniciustixu.github.io/TTS_Muito_Foda/TTS_v4.1.8.zip",
+  "sha256": "f0ed152d5bf72c6ddbd6529a07be4378b04a342b9471458a6c1325845e0f8e44",
+  "size": 38909418,
   "notes": [
-    "Volume das vozes customizadas agora em decibéis (dB), de -30 a +20",
-    "Vozes amplificadas distorcem menos nos picos"
+    "Voz Thalita removida: o limite de uso gratuito era baixo demais pra todos",
+    "As vozes Edge agora são Francisca e Antonio"
   ],
   "mandatory": false
 }

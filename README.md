@@ -7,13 +7,13 @@ Sistema de Text-to-Speech para chat ao vivo do YouTube com suporte a ElevenLabs 
 
 ## Download
 
-Baixe a versão mais recente em [TTS_v4.1.7.zip](https://viniciustixu.github.io/TTS_Muito_Foda/TTS_v4.1.7.zip).
+Baixe a versão mais recente em [TTS_v4.1.8.zip](https://viniciustixu.github.io/TTS_Muito_Foda/TTS_v4.1.8.zip).
 
 ## Funcionalidades
 
 - Leitura de chat ao vivo do YouTube via API
 - Sintetização de voz com ElevenLabs (vozes variadas)
-- Fallback automático para edge-tts (Thalita, Antônio ou Francisca, português BR)
+- Fallback automático para edge-tts (Francisca ou Antônio, português BR)
 - Suporte a múltiplas chaves de API com rodízio automático
 - Barra de progresso do consumo de caracteres ElevenLabs
 - Controle de volume com scroll do mouse
@@ -22,7 +22,7 @@ Baixe a versão mais recente em [TTS_v4.1.7.zip](https://viniciustixu.github.io/
 - Filtro de palavras banidas
 - Prefixo opcional para filtrar mensagens
 - Detecção de risadas com áudio personalizado
-- Modo "apenas Edge" (edge-tts sem ElevenLabs, com Thalita, Antônio ou Francisca)
+- Modo "apenas Edge" (edge-tts sem ElevenLabs, com Francisca ou Antônio)
 - Persistência de configurações
 - Prevenção de múltiplas instâncias
 - Janela redimensionável
