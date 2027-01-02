@@ -1,12 +1,12 @@
 {
-  "version": "4.1.8",
+  "version": "4.1.9",
   "url": "https://viniciustixu.github.io/TTS_Muito_Foda/home",
-  "download": "https://viniciustixu.github.io/TTS_Muito_Foda/TTS_v4.1.8.zip",
-  "sha256": "f0ed152d5bf72c6ddbd6529a07be4378b04a342b9471458a6c1325845e0f8e44",
-  "size": 38909418,
+  "download": "https://viniciustixu.github.io/TTS_Muito_Foda/TTS_v4.1.9.zip",
+  "sha256": "881a6b906e1b645ae0b33e13980fe3d4948b8ddaa0af027e4c08aea95d146500",
+  "size": 38910973,
   "notes": [
-    "Voz Thalita removida: o limite de uso gratuito era baixo demais pra todos",
-    "As vozes Edge agora são Francisca e Antonio"
+    "Janela não fica mais espremida em PCs com o texto do Windows aumentado",
+    "Em telas pequenas, a janela se ajusta pra caber"
   ],
   "mandatory": false
 }
